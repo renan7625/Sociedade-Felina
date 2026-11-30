@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sociedade Felina, ficção filosófica de Renan Ruan Vilas Boas</title>
+<meta name="description" content="Distopia na Rússia: após um atentado terrorista, o Estado tenta impor uma nova constituição. Entre liberdade e proteção, um ministro tem suas certezas desmoronadas. E-book de ficção filosófica com 142 páginas, acesso imediato e garantia de 7 dias.">
+<meta name="theme-color" content="#0A0A0D">
+<link rel="canonical" href="https://catabase.com.br/">
+
+<!-- ===== PRÉVIA DE LINK (WhatsApp, Instagram, Facebook, X) =====
+     Estas tags precisam ficar no HTML estático (os robôs de prévia não executam JS).
+     Se mudar o domínio, troque "catabase.com.br" em canonical, og:image, og:url e twitter:image.
+     A imagem de prévia é um JPG 1200x630 (formato mais compatível com o WhatsApp; evite WebP aqui).
+     Depois de publicar, force a atualização do cache em:
+       https://developers.facebook.com/tools/debug/  (vale também para Instagram/WhatsApp) -->
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Sociedade Felina">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Sociedade Felina, de Renan Ruan Vilas Boas">
+<meta property="og:description" content="Ficção filosófica sobre poder, liberdade e verdade. E-book com 142 páginas e garantia de 7 dias.">
+<meta property="og:url" content="https://catabase.com.br/">
+<meta property="og:image" content="https://catabase.com.br/assets/og-capa.jpg">
+<meta property="og:image:secure_url" content="https://catabase.com.br/assets/og-capa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Capa do e-book Sociedade Felina, de Renan Ruan Vilas Boas">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sociedade Felina, de Renan Ruan Vilas Boas">
+<meta name="twitter:description" content="Ficção filosófica sobre poder, liberdade e verdade. E-book com 142 páginas e garantia de 7 dias.">
+<meta name="twitter:image" content="https://catabase.com.br/assets/og-capa.jpg">
+<meta name="twitter:image:alt" content="Capa do e-book Sociedade Felina">
+<meta name="author" content="Renan Ruan Vilas Boas">
+<meta name="robots" content="index,follow,max-image-preview:large">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A0A0D'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23C89B3C'%3ESF%3C/text%3E%3C/svg%3E">
+
+<!-- ===== PERFORMANCE =====
+     • Só a capa do hero é pré-carregada (é o elemento do LCP).
+     • Fontes carregam sem bloquear a renderização (truque media="print" + onload).
+     • Scripts de rastreamento NÃO ficam aqui: carregam só após consentimento, em tempo ocioso. -->
+<link rel="preload" as="image" href="assets/capa-livro.webp" type="image/webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,800;1,500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:ital,wght@0,700;0,800;1,500&display=swap"></noscript>
+
+<!-- Dados estruturados (livro). O preço aqui deve bater com produto.preco em config.js -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"Sociedade Felina","author":{"@type":"Person","name":"Renan Ruan Vilas Boas"},"bookFormat":"https://schema.org/EBook","numberOfPages":142,"inLanguage":"pt-BR","image":"https://catabase.com.br/assets/og-capa.jpg","offers":{"@type":"Offer","price":"47.00","priceCurrency":"BRL","availability":"https://schema.org/InStock","url":"https://catabase.com.br/#oferta"}}</script>
+
+<style>
+/* ===== VARIÁVEIS DE COR ===== */
+:root{--bg:#0A0A0D;--card:#14161D;--line:#262936;--tx:#F5F5F7;--mu:#A1A1AA;--ac:#C89B3C;--ac2:#DDB255}
+*{box-sizing:border-box;margin:0}
+html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--tx);font:400 1.0625rem/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:800;line-height:1.1}
+h2{font-size:clamp(1.9rem,5vw,3rem);margin-bottom:.5em}
+h3{font-size:1.5rem;margin-bottom:.4em}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac2);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+.mu{color:var(--mu)}
+[hidden]{display:none!important}
+
+/* ===== BOTÕES ===== */
+.btn{display:inline-block;background:var(--ac);color:var(--bg);font-weight:700;font-size:1rem;padding:17px 32px;border:0;border-radius:10px;text-decoration:none;text-align:center;cursor:pointer;transition:background .2s,transform .2s,box-shadow .2s;font-family:inherit}
+.btn:hover{background:var(--ac2);transform:translateY(-2px);box-shadow:0 10px 30px rgba(200,155,60,.28)}
+.btn.sm{padding:10px 18px;font-size:.85rem}
+.btn.line{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.btn.line:hover{background:rgba(200,155,60,.12);box-shadow:none}
+
+
+/* ===== CABEÇALHO ===== */
+header{position:fixed;top:0;left:0;right:0;z-index:30;background:rgba(10,10,13,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:800;letter-spacing:.12em;font-size:1rem}
+
+/* ===== HERO ===== */
+.hero{padding:120px 0 90px;background:radial-gradient(700px 460px at 80% 40%,rgba(200,155,60,.16),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;grid-template-areas:"tag cover" "h1 cover" "sub cover" "cta cover" "proof cover";grid-template-rows:repeat(5,auto);column-gap:56px;align-content:center}
+.tag{grid-area:tag;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:var(--ac);font-weight:500;margin-bottom:18px}
+.hero h1{grid-area:h1;font-size:clamp(3.2rem,9vw,6.4rem);margin-bottom:.25em}
+.sub{grid-area:sub;font-size:1.2rem;max-width:36ch;margin-bottom:1.6em}
+.cta{grid-area:cta;justify-self:start}
+.proof{grid-area:proof;margin-top:16px;font-size:.88rem;color:var(--mu)}
+.cover{grid-area:cover;align-self:center}
+.cover img{width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 74%,transparent 100%);mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 74%,transparent 100%)}
+.offer .box>img{-webkit-mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 74%,transparent 100%);mask-image:radial-gradient(ellipse closest-side at 50% 50%,#000 74%,transparent 100%)}
+.deal{margin-bottom:14px;color:var(--mu)}.deal b{font-family:"Playfair Display",serif;font-size:clamp(1.8rem,8vw,2.2rem);color:var(--ac2);margin-left:6px;vertical-align:-3px}
+
+/* ===== DEPOIMENTO EM DESTAQUE (logo após o botão do Hero) ===== */
+.featured{padding:56px 0;background:var(--card);border-block:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:minmax(240px,300px) 1fr;gap:48px;align-items:center;max-width:860px;margin:0 auto}
+.feat h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+.feat blockquote{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.35rem;line-height:1.5;color:var(--ac2);margin:.4em 0 .6em}
+.feat .who{color:var(--mu);font-size:.92rem}
+
+/* ===== MANIFESTO ===== */
+.manifesto{background:var(--bg)}
+.manifesto .in{max-width:760px;margin:0 auto}
+.manifesto p{margin-bottom:1.3em;font-size:1.2rem;line-height:1.75}
+.manifesto p:first-child{font-family:"Playfair Display",serif;font-size:clamp(1.7rem,4.5vw,2.5rem);line-height:1.25;font-weight:700}
+.manifesto strong{color:var(--ac2);font-weight:500}
+.manifesto .last{font-family:"Playfair Display",serif;font-style:italic;font-size:1.5rem;color:var(--ac2);margin:1.4em 0 0}
+
+/* ===== SINOPSE EM TRÊS ATOS ===== */
+.lede{max-width:56ch;color:var(--mu)}
+.acts-list{list-style:none;padding:0;margin:40px 0 0;max-width:820px;border-top:1px solid var(--line)}
+.act{display:grid;grid-template-columns:76px 1fr;gap:8px 24px;padding:32px 0;border-bottom:1px solid var(--line)}
+.act .num{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:2.6rem;line-height:1;color:var(--ac)}
+.act .kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;color:var(--mu);margin-bottom:6px}
+.act h3{margin-bottom:.35em}
+.act .hook{font-weight:700;font-size:1.12rem;line-height:1.45;margin-bottom:.5em}
+.act p:last-child{color:#d4d4d8}
+.pullquote{max-width:760px;margin:48px 0 0;padding:4px 0 4px 26px;border-left:3px solid var(--ac)}
+.pullquote blockquote{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(1.3rem,3.4vw,1.8rem);line-height:1.45}
+.pullquote figcaption{margin-top:12px;color:var(--mu);font-size:.92rem}
+/* ===== DEPOIMENTOS (galeria) ===== */
+.band{background:var(--card);border-block:1px solid var(--line)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center;gap:22px;margin-top:34px}
+video{width:100%;aspect-ratio:9/16;object-fit:cover;object-position:50% 25%;background:#000;border-radius:12px;border:1px solid var(--line)}
+.vids figcaption{margin-top:10px;font-size:.9rem;color:var(--mu)}
+.vids figcaption.qt{font-style:italic;color:var(--tx)}
+
+/* ===== PARA QUEM É ===== */
+.fit .cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:30px}
+.fit ul{list-style:none;padding:0;display:grid;gap:14px}
+.fit li{padding-left:30px;position:relative}
+.fit li::before{content:"";position:absolute;left:0;top:.85em;width:14px;height:2px;background:var(--ac)}
+.fit .no li::before{background:#B91C1C}
+.chips{margin-top:46px;padding-top:30px;border-top:1px solid var(--line)}
+.chips+.chips{margin-top:28px;padding-top:0;border-top:0}
+.chips ul{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chips li{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:.95rem;padding-left:16px}
+.chips li::before{display:none}
+
+
+/* ===== AUTOR ===== */
+.author .wrap{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:56px;align-items:center}
+/* Foto inteira, sem recorte: o contêiner tem a proporção da foto (4:5) e a imagem usa
+   object-fit:contain, então qualquer tamanho mostra o retrato completo (fundo preto casa com a foto). */
+.portrait{margin:0;width:100%;max-width:400px;max-height:520px;aspect-ratio:4/5;background:#000;border:1px solid rgba(200,155,60,.35);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.portrait img{width:100%;height:100%;object-fit:contain;object-position:center}
+
+/* ===== FAQ (sanfona) ===== */
+.faq{max-width:720px;margin:0 auto}
+.faq .q{border-bottom:1px solid var(--line)}
+.faq button{width:100%;display:flex;justify-content:space-between;gap:16px;background:none;border:0;color:var(--tx);font:500 1.08rem Inter,sans-serif;text-align:left;padding:20px 0;cursor:pointer}
+.faq button::after{content:"+";color:var(--ac);font-size:1.5rem;line-height:1;transition:transform .3s}
+.faq button[aria-expanded=true]::after{transform:rotate(45deg)}
+.faq .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.faq .a.open{grid-template-rows:1fr}
+.faq .a>div{overflow:hidden;color:var(--mu)}
+.faq .a p{padding-bottom:20px}
+
+/* ===== OFERTA FINAL ===== */
+.offer{background:radial-gradient(600px 400px at 50% 30%,rgba(200,155,60,.12),transparent 70%)}
+.box{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--ac);border-radius:18px;padding:40px 32px;text-align:center}
+.box>img{width:200px;height:auto;margin:0 auto 18px}
+.box ul{list-style:none;padding:0;margin:20px auto;display:inline-grid;gap:10px;text-align:left}
+.box li::before{content:"✓";color:var(--ac);margin-right:10px;font-weight:700}
+/* Preço: flex com quebra de linha. O "R$ 47,00" usa clamp() e nunca passa da largura do card;
+   se faltar espaço, o preço riscado sobe para a linha de cima, mantendo o destaque do valor principal. */
+.price{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 12px;margin:14px 0 4px;max-width:100%;min-width:0}
+.price s{color:var(--mu);font-size:clamp(1rem,4.6vw,1.3rem);white-space:nowrap}
+.price strong{font-family:"Playfair Display",serif;font-size:clamp(2.6rem,13vw,4rem);line-height:1;color:var(--ac2);white-space:nowrap;min-width:0;max-width:100%}
+.seal{display:flex;gap:14px;align-items:center;text-align:left;margin:26px 0 0;padding:16px;border:1px dashed var(--line);border-radius:12px;font-size:.92rem;color:var(--mu)}
+.seal b{font-family:"Playfair Display",serif;font-size:2.4rem;color:var(--ac);line-height:1}
+.box .btn{width:100%;margin-top:20px}
+
+/* ===== RODAPÉ LEGAL ===== */
+footer{padding:48px 0 120px;border-top:1px solid var(--line);color:var(--mu);font-size:.9rem}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.fgrid h4{font:700 .78rem Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--tx);margin-bottom:12px}
+.fgrid ul{list-style:none;padding:0;display:grid;gap:8px}
+.fgrid a,.fgrid button{color:var(--tx);background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.fine{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);font-size:.8rem;line-height:1.6;display:grid;gap:8px}
+
+/* ===== BOTÃO FIXO NO MOBILE ===== */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(10,10,13,.96);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility 0s .25s}
+.sticky.show{transform:none;visibility:visible;transition:transform .25s,visibility 0s}
+.sticky b{display:block;color:var(--ac2);font-size:1.1rem;line-height:1.2}
+
+
+
+.fmt{color:var(--mu);font-size:.92rem;margin:-6px 0 14px}
+.box .fmt{margin:0 0 4px}
+/* ===== CAPÍTULO 1 (leitura na página) ===== */
+.reader{padding:72px 0}
+.reader .in{max-width:760px;margin:0 auto}
+.reader details{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.reader summary{list-style:none;cursor:pointer;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:700;color:var(--ac2)}
+.reader summary::-webkit-details-marker{display:none}
+.reader summary::after{content:"+";font-size:1.6rem;line-height:1;color:var(--ac)}
+.reader details[open] summary::after{content:"–"}
+.reader .scroll{max-height:72vh;overflow-y:auto;padding:8px 28px 28px;border-top:1px solid var(--line);font-family:Georgia,"Times New Roman",serif;font-size:1.18rem;line-height:1.85;color:#e4e4e7;-webkit-overflow-scrolling:touch}
+.reader .scroll h3{font-size:1.9rem;text-align:center;margin:28px 0 22px}
+.reader .scroll h4{font-family:"Playfair Display",Georgia,serif;text-align:center;color:var(--ac2);margin:1.6em 0 .6em;font-size:1.1rem}
+.reader .scroll p{margin:0 0 1em;text-align:left}
+.reader .scroll p.art{padding-left:14px;border-left:2px solid var(--line);font-size:1.05rem}
+.reader .end{text-align:center;padding:28px 0 6px;border-top:1px solid var(--line);margin-top:28px;font-family:Inter,system-ui,sans-serif}
+.reader .end p{margin-bottom:14px}
+@media (max-width:860px){.reader{padding:48px 0}.reader .scroll{padding:6px 18px 22px;font-size:1.08rem}}
+
+/* ===== MOBILE ===== */
+@media (max-width:860px){
+.box{padding:32px 20px}
+.box .btn{padding-inline:12px}
+section{padding:64px 0}
+.hero{padding:96px 0 56px}
+.hero .wrap{grid-template-columns:1fr;grid-template-areas:"tag" "h1" "cover" "sub" "cta" "proof"}
+.cover{max-width:330px;margin:0 auto 10px}
+.hero h1{margin-bottom:.1em}
+.cta .btn{width:100%}
+.featured{padding:44px 0}
+.feat{grid-template-columns:1fr;gap:24px;justify-items:center;text-align:center}
+.feat figure{width:min(300px,100%)}
+.act{grid-template-columns:1fr;padding:26px 0}.act .num{font-size:2rem}
+.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:14px;justify-content:flex-start}
+.vids figure{flex:0 0 74%;scroll-snap-align:center}
+.author .wrap{grid-template-columns:1fr;gap:28px}.portrait{max-width:320px;max-height:400px;margin:0 auto}
+.fit .cols{grid-template-columns:1fr;gap:30px}
+.fgrid{grid-template-columns:1fr;gap:26px}
+.sticky{display:flex}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+<span class="logo">SOCIEDADE FELINA</span>
+<a class="btn sm" data-checkout data-loc="header" href="#oferta">QUERO LER AGORA</a>
+</div></header>
+
+<main>
+
+<!-- =================== HERO =================== -->
+<section class="hero"><div class="wrap">
+<p class="tag">Ficção filosófica · E-book · 142 páginas</p>
+<h1>Sociedade Felina</h1>
+<p class="sub">Um ministro defende o poder absoluto. Três dias no deserto desfazem tudo o que ele julgava saber.</p>
+<div class="cta">
+  <p class="deal">Por apenas <b>R$&nbsp;47,00</b></p>
+  <p class="fmt">E-book em PDF. Não é livro impresso.</p>
+  <!-- O href real (Hotmart + UTMs) é aplicado pelo app.js a partir de config.js -->
+  <a class="btn" data-checkout data-loc="hero" href="#oferta">QUERO LER SOCIEDADE FELINA AGORA</a>
+</div>
+<p class="proof">Entrega digital imediata • Pagamento 100% seguro via Hotmart • 7 dias de garantia<span class="parc" hidden><br>Ou 6x de R$&nbsp;<b data-parc></b> no cartão</span></p>
+<!-- Capa: arquivo externo (antes estava embutida em base64 e pesava ~320 KB no HTML) -->
+<div class="cover"><img src="assets/capa-livro.webp" width="1213" height="1296" alt="Capa do e-book Sociedade Felina, de Renan Ruan Vilas Boas" fetchpriority="high" decoding="async"></div>
+</div></section>
+
+<!-- =================== DEPOIMENTO EM DESTAQUE (1º vídeo) ===================
+     Fica logo depois do botão do Hero. Frase e nome vêm de config.js > depoimentos[0] -->
+<section class="featured" aria-labelledby="destaque-t"><div class="wrap">
+<div class="feat">
+  <figure>
+    <!-- preload="none" + poster: o vídeo (3,8 MB) só baixa quando a pessoa toca em play -->
+    <video controls preload="none" playsinline poster="assets/poster-1.webp" data-i="0" aria-label="Depoimento em vídeo de leitor, 50 segundos"><source src="assets/depoimento-1.mp4" type="video/mp4">Seu navegador não reproduz este vídeo.</video>
+  </figure>
+  <div>
+    <p class="tag" style="margin-bottom:10px">Depoimento de leitor</p>
+    <h2 id="destaque-t">Quem leu, não saiu ileso.</h2>
+    <blockquote data-quote="0" hidden></blockquote>
+    <p class="who" data-who="0" hidden></p>
+  </div>
+</div>
+</div></section>
+
+<!-- =================== MANIFESTO =================== -->
+<section class="manifesto"><div class="wrap"><div class="in">
+<p>Você acredita ser livre. Acredita que escolhe o que pensa, o que teme e a quem obedece.</p>
+<p>Spinoza desconfiava: os homens se julgam livres porque <strong>conhecem as próprias ações</strong> e <strong>ignoram as causas</strong> que as determinam.</p>
+<p>Em <em>Sociedade Felina</em>, um ministro defende o <strong>poder absoluto</strong> e a segurança como justificativa para a opressão, até o deserto desfazer cada uma dessas certezas.</p>
+<p>Este livro não oferece respostas fáceis. Oferece <strong>perguntas que você não vai conseguir ignorar</strong>.</p>
+<p class="last">Em tempo de guerra, vigilância não é proteção: é prisão.</p>
+</div></div></section>
+
+<!-- =================== SINOPSE EM TRÊS ATOS =================== -->
+<section id="sinopse"><div class="wrap">
+<h2>Sinopse em três atos</h2>
+<p class="lede">Uma distopia ambientada na Rússia. Depois de um atentado terrorista, o Estado propõe uma nova constituição: até onde ele iria para que a população abra mão da vontade de viver e aceite trocar liberdade por proteção? Conflitos morais modernos, sem respostas fáceis.</p>
+<ol class="acts-list">
+<li class="act">
+  <span class="num" aria-hidden="true">I</span>
+  <div>
+    <p class="kicker">Ato I · O poder no auge</p>
+    <h3>O Leviatã</h3>
+    <p class="hook">Um ministro que jura que a liberdade é ilusão.</p>
+    <p>Na Rússia ferida por ataques terroristas, Ivan Petrov, Ministro da Justiça, precisa fazer o país aceitar uma nova constituição que reduz direitos civis em nome da segurança. Entre o medo, a revolta nas ruas e o poder do Estado, nasce o dilema: liberdade ou proteção?</p>
+  </div>
+</li>
+<li class="act">
+  <span class="num" aria-hidden="true">II</span>
+  <div>
+    <p class="kicker">Ato II · Do grego, descida</p>
+    <h3>Catábase</h3>
+    <p class="hook">Ele é levado ao deserto e encara o que fez.</p>
+    <p>Diante da brutalidade das próprias ações, Ivan enfrenta o vazio, a moralidade de suas escolhas e a ideia de que o livre-arbítrio talvez não exista.</p>
+  </div>
+</li>
+<li class="act">
+  <span class="num" aria-hidden="true">III</span>
+  <div>
+    <p class="kicker">Ato III · Do grego, subida</p>
+    <h3>Anábase</h3>
+    <p class="hook">Ele volta sem certezas e sem ser herói.</p>
+    <p>Depois de três dias, começa uma busca pela verdade além do Estado. Ela não termina: a verdade é um processo, não um destino.</p>
+  </div>
+</li>
+</ol>
+<!-- Citação do livro: texto vem de config.js > citacao. Vazia = oculta. -->
+<figure class="pullquote" id="citacao" hidden>
+  <blockquote data-cit-texto></blockquote>
+  <figcaption data-cit-fonte></figcaption>
+</figure>
+</div></section>
+
+<!-- =================== CAPÍTULO 1 GRATUITO (texto integral, dentro da página) =================== -->
+<section class="reader" id="capitulo"><div class="wrap"><div class="in">
+<h2>Leia o Capítulo 1 gratuitamente</h2>
+<p class="mu" style="margin-bottom:24px">O Ato I completo, sem sair desta página. Abra e role para ler.</p>
+<details>
+<summary>Ler o Capítulo 1 gratuitamente</summary>
+<div class="scroll" tabindex="0" aria-label="Texto do Capítulo 1">
+<h3>I: O Leviatã</h3>
+<p>A bordo do meu carro, eu me dirigia para a minha entrevista. Finalmente o serviço secreto havia me liberado para essa ocasião. Era um dia chuvoso e frio; havia um congestionamento na rua que logo seria resolvido. Infelizmente, um irmão felino bateu contra um muro e acabou morrendo. Eu detesto pegar trânsito. A vida na metrópole é diferente da vida no campo; possui suas vantagens e desvantagens. Um ônibus havia parado ao meu lado, e felinos estavam espremidos uns contra os outros. Aquilo era terrível de se ver; nós nos tratávamos como lixo. Uma criança fêmea se aproximou do vidro e sorriu para mim. Seus pelos eram escuros, e ela tinha alguns fios brancos em seu bigode.</p>
+<p>O trânsito finalmente começou a fluir, e eu segui para a minha entrevista. Ao estacionar o veículo, paparazzi surgiram de seus próprios carros. Eles estavam apenas aguardando a minha chegada. Flashes de câmeras me cegavam enquanto eu tentava apenas subir as escadas até a porta principal.</p>
+<p>— Ivan Petrov! Eu tenho uma pergunta!</p>
+<p>Eles se aproximavam de mim como verdadeiros cachorros. Desejavam ver o meu sangue.</p>
+<p>— Sabemos que você é apenas uma peça para essa nova constituição! Fique sabendo que ninguém aqui aprova você.</p>
+<p>Aquela fêmea cuspiu em mim, e parte da sua saliva ficou presa em meu bigode.</p>
+<p>— Eu não posso falar nada! Me desculpem</p>
+<p>O serviço secreto me impediu de falar com qualquer repórter, exceto para a entrevista na GI.</p>
+<p>— Nós sabemos, Ivan! Essa maldita guerra não tem fim!</p>
+<p>Finalmente consegui chegar até a porta principal. Adentrei o local com calma, e o contraste foi brutal. Fui recebido por um sorriso amigável e por abraços calorosos. Era Anastasia.</p>
+<p>— Ivan Petrov! É muito bom ver o senhor aqui. Sei o quanto é ocupado. Foi muito difícil conseguir essa entrevista, ainda mais no tempo de guerra em que estamos.</p>
+<p>O rosto dela era amigável. Ultimamente, tenho recebido apenas palavras cruéis. Seus pelos realmente eram bem cuidados; ela não parecia ter quarenta e cinco anos.</p>
+<p>— Fico feliz em estar aqui, Anastasia. O serviço secreto tinha medo de mais um ataque. Aquilo que ocorreu na praça foi... Ela estendeu a sua pata, impedindo-me de falar.</p>
+<p>— Chega. Não estamos aqui para falar disso. Estamos aqui para falar de coisas boas.</p>
+<p>Aquela felina sabia como conduzir uma entrevista. Não é à toa que era a única que podia fazer perguntas ao presidente.</p>
+<p>— Venha por aqui.</p>
+<p>Ela seguiu em frente, passando por um corredor. Alguns felinos que estavam trabalhando em seus computadores se levantaram e me cumprimentaram.</p>
+<p>— Estamos juntos com você, Ivan! Esses terroristas precisam pagar pelo que fizeram. Precisamos de uma nova constituição que os faça tremer ao pensarem em nos atacar novamente.</p>
+<p>Havia entusiasmo nos olhos deles. Eles realmente entendiam que aqueles ataques não iriam parar. Precisávamos proteger o nosso povo, e isso só seria possível com um Estado mais forte.</p>
+<p>— Farei o meu melhor para proteger todos.</p>
+<p>Um felino com pelos cinzentos se aproximou de mim.</p>
+<p>— Temos certeza de que sim, Ministro! Não desejamos mais violência, apenas que ela pare. Mas talvez, para pará-la, seja necessário um ato de violência ainda maior, que inflija medo nesses terroristas.</p>
+<p>Concordei com a cabeça. Ele apertou a minha pata de forma firme e saiu com um sorriso no rosto.</p>
+<p>— Quem era ele, Anastasia?</p>
+<p>Ela pareceu surpresa com a pergunta.</p>
+<p>— Esse que acaba de falar com o senhor é o dono da GI. Ele admira muito o seu trabalho.</p>
+<p>Ela caminhou mais alguns metros até chegarmos ao elevador, tirou alguns chicletes da bolsa e me ofereceu, mas eu logo recusei. Assim que a cabine chegou, subimos até o último andar. Ela se manteve em silêncio; só era possível ouvir o barulho dela fazendo bolas de chiclete e estourando-as logo em seguida. Assim que chegamos ao andar, a porta se abriu, revelando uma parede de vidro por onde era possível ver quase toda a cidade. Aquilo me doía. Mesmo colocando mais ônibus nas ruas, ainda assim tínhamos problemas de trânsito intenso. A nossa espécie se reproduzia de forma muito acelerada. Ao redor da metrópole, pude ver prédios que estavam sendo construídos; a solução para a alta demanda populacional era a verticalização da cidade. A Mãe Rússia precisava crescer, e quanto mais rápido, melhor. Senti uma pata apertando o meu braço.</p>
+<p>— Perdido em seus pensamentos, Ivan?</p>
+<p>— Não... Vamos prosseguir.</p>
+<p>Um sorriso surgiu em sua face, e ela caminhou até uma sala grande. A mesa era imensa, posicionada no centro do ambiente, e farta em comida. Aquele lugar tinha um cheiro agradável de flores, e a parede à esquerda era feita de vidro. Ela indicou uma cadeira para que eu me sentasse. Com o botão de um controle, ela ligou uma câmera que estava ao meu lado esquerdo. Um sorriso simpático surgiu no rosto dela.</p>
+<p>— Nervosismo atrapalha a entrevista.</p>
+<p>Ela disse isso tão baixo que eu quase não ouvi. Seus olhos estavam fixos no chão.</p>
+<p>— Eu não estou nervoso, Anastasia.</p>
+<p>Ela me olhou de forma assustada.</p>
+<p>— Mas eu estou, Ivan. O serviço secreto irá analisar toda a entrevista e verá o que será apresentado ao público. Eu apoio uma nova constituição, mas tenho receio de que as minhas perguntas possam ser interpretadas de forma errada e...</p>
+<p>— Fique tranquila, Anastasia. Eu garanto que nada vai acontecer contigo. A nova constituição só irá punir os terroristas. Você é uma ótima felina; nada vai te acontecer.</p>
+<p>A preocupação dela diminuiu de forma visível em seu rosto.</p>
+<p>— Tudo bem. Obrigada, Ivan.</p>
+<p>Ela pegou uma garrafa de água que estava sobre a mesa e bebeu um pouco.</p>
+<p>— Caso sinta fome durante a nossa entrevista, pegue algo para comer em cima da mesa. Fizemos isso para você... O serviço secreto te guarda a sete chaves, não sabíamos o que você gosta de comer, então trouxemos um pouco de tudo.</p>
+<p>Aquilo era um desperdício enorme.</p>
+<p>— Obrigado, Anastasia.</p>
+<p>— Certo! Vamos começar.</p>
+<p>Ela tirou o seu celular do bolso e me encarou.</p>
+<p>— Desejo começar falando sobre a sua carreira, Ivan. Você entrou na política aos 24 anos. Começou com cargos pequenos até chegar a Ministro da Justiça. Você se sente um felino bem- sucedido?</p>
+<p>— Sim. Foi um pouco difícil, mas com trabalho duro tudo é possível. Devemos sempre ser os melhores profissionais e agarrar as oportunidades quando elas aparecem.</p>
+<p>Ela assentia com a cabeça enquanto eu falava.</p>
+<p>— Seu ponto de vista é muito interessante e positivo.</p>
+<p>Quando jovem e iniciante na carreira política, você disse que queria o cargo da presidência. Esse é o cargo mais alto e de maior prestígio. Você ainda o deseja?</p>
+<p>— Não. O senhor Boris é um ótimo presidente. A população está contente com ele no poder.</p>
+<p>Ela esfregou as patas, insatisfeita com a resposta, enquanto suspirava.</p>
+<p>— Durante vinte anos de carreira, você espera por isso. O senhor Boris está há quinze anos ocupando a cadeira de presidente. Você não acha que seja hora de trocar de liderança? Sei que a população gosta dele, mas ele é o único felino que pode concorrer ao cargo da presidência. Todos aqui gostam da sua eficiência; você já elaborou sozinho mais de mil leis para a garantia da segurança da população.</p>
+<p>— O senhor Boris é um ótimo felino, Anastasia. Ele poderia permanecer no poder por mais quinze anos e, ainda assim, tenho certeza de que faria um ótimo trabalho. Esse felino é como o vinho: quanto mais velho fica, melhor se torna. Seus esforços são imensos para manter a ordem na Rússia. Ainda mais depois do ataque terrorista na praça.</p>
+<p>Ela se recostou na cadeira, insatisfeita com a minha resposta novamente. Lentamente, tomou mais um gole de água.</p>
+<p>— Eu não entendo como um felino do seu porte se sente tão confortável em uma posição dessas. Todo presidente russo já foi Ministro da Justiça, mas todos eles permaneceram nesse cargo por menos de dois anos. O senhor está há catorze anos. Você não sente raiva disso? O cargo como Ministro da Justiça é ótimo, mas deve ser passageiro...</p>
+<p>— Eu não tenho por que sentir raiva. Devemos dar oportunidades para outros felinos; é isso que a nossa constituição diz: "Todo felino que se esforçar será recompensado".</p>
+<p>Ela roía as garras sem parar, um claro sinal de nervosismo.</p>
+<p>— Eu gostaria de desligar a câmera um pouco. Tudo bem para você, Ivan?</p>
+<p>— Claro. Pode desligar.</p>
+<p>Ela apanhou um controle e desligou a câmera.</p>
+<p>— Você realmente acredita que a meritocracia exista, Ivan?</p>
+<p>Sei que a nossa constituição fala isso, mas há felinos que são mortos pelos próprios pais. Há felinos com condições sociais terríveis... Você acha que isso realmente funciona? Há felinos viciados em Droga de Gato, o que é uma tristeza enorme para o nosso país. Você é filho de empresários, teve uma infância saudável e hoje ocupa o cargo de Ministro da Justiça. O quanto do seu sucesso é mérito seu? E o quanto não foi determinado pela família e pelo lugar onde nasceu?</p>
+<p>— A nossa constituição informa que todo felino tem o livre-arbítrio. É ciência pura. Cada felino possui o seu direito de escolha natural. Cabe a ele decidir se irá utilizá-lo para o bem ou para o mal. Você citou um problema profundo de nossa sociedade: a desigualdade social. Há felinos que realmente têm uma vida horrível, mas cabe a nós, por meio de ações sociais, projetos de inclusão e representatividade, melhorar a condição dessas pessoas. Há dez anos não havia saneamento básico na Rússia; hoje em dia já temos. Um país com saneamento básico é um país com mais saúde. Gostaria de ajudar todas essas pessoas de uma única vez, mas sou apenas um felino. A Droga de Gato também é um problema terrível em nossa sociedade, mas está sendo combatido. Eu tenho fé que, no futuro, esses problemas serão minimizados até que, enfim, desapareçam.</p>
+<p>Finalmente, ela pareceu satisfeita com a minha resposta. Inclinou-se em minha direção.</p>
+<p>— O serviço secreto pediu que eu não falasse de certos assuntos... Mas eu gostaria de saber sobre o ataque na praça.</p>
+<p>— Claro. Está sendo confuso para todos nós. Aconteceu há apenas três dias. O serviço secreto irá fornecer mais informações para a mídia daqui a cinco dias.</p>
+<p>— Me conte mais, Ivan.</p>
+<p>Pensar sobre aquilo fazia a minha cabeça doer. Respirei o mais fundo possível e falei da forma mais controlada que pude para evitar o choro.</p>
+<p>— Os terroristas planejaram esse ataque há três meses.</p>
+<p>Havia uma excursão escolar infantil na praça, filhotes que vieram assistir a um show de dança. Era um evento enorme. Eles chegaram horas mais cedo, instalaram bombas em lugares estratégicos... Não sobrou nenhum felino. Uma perda terrível para a Mãe Rússia. O serviço secreto está cuidando do assunto. As pessoas se sentem revoltadas e com medo. É só isso que posso falar. Ela assentiu com a cabeça e olhou para o teto.</p>
+<p>— Essa nova constituição... Do que se trata?</p>
+<p>— Ela é a nossa única opção contra esses terroristas. Eles estão espalhados por todos os lugares; não conseguimos distinguir cada felino. A ideia principal da nova constituição é reduzir os direitos civis de forma momentânea, com o objetivo de combater esses criminosos. Caso contrário, seremos vítimas de mais ataques como esse.</p>
+<p>— Alguns felinos chamam o Estado de Leviatã, o monstro marinho. Eles dizem que isso não passa de uma manobra para ganhar mais poder sobre as nossas vidas. Que essa constituição não será temporária, mas eterna. O que acha, Ivan?</p>
+<p>— Acho ofensivo. Dediquei vinte anos da minha vida ao Estado. Ele não é uma besta marinha, é uma ferramenta de que precisamos. Precisamos aumentar o seu tamanho para conter os terroristas. O objetivo do Estado é melhorar a vida de todos, sem exceção, assim como garantir a integridade física e psicológica de cada cidadão. Cada felino tem o direito de ir e vir, além de poder manifestar a sua fé.</p>
+<p>Aquela entrevista durou mais de quatro horas seguidas. Quando finalmente acabou, Anastasia me entregou um papel com o número do telefone dela.</p>
+<p>Eu estava faminto, então decidi almoçar em um restaurante próximo. O que foi uma péssima ideia. Havia uma manifestação ocorrendo contra a nova constituição. Assim que viram o meu carro, armaram-se com pedaços de madeira e pedras. O serviço secreto havia me fornecido um veículo blindado, então eu estava seguro. Aqueles felinos batiam com toda a força contra os vidros enquanto gritavam. Se eu abrisse a porta, seria espancado até a morte.</p>
+<p>Com o celular, emiti um alerta para o serviço secreto; com alguma sorte, eles chegariam rápido. Meu carro estava completamente cercado e, quando aqueles felinos perceberam que não conseguiriam quebrar os vidros, decidiram virar o veículo. Com o esforço conjunto deles, o carro começou a balançar de um lado para o outro até que, finalmente, capotou. Pude ouvir gritos de alegria intensa do lado de fora.</p>
+<p>Agora, de cabeça para baixo, eu tentava me soltar do cinto, quando um daqueles felinos jogou um coquetel molotov contra a lataria. O interior começou a esquentar e, no meio do meu desespero, consegui me soltar. Eu tinha apenas duas opções: morrer carbonizado ou ser espancado até a morte pelos manifestantes.</p>
+<p>Por um golpe de sorte, um caminhão de bombeiros chegou e disparou jatos de água no carro e na multidão. Em seguida, vieram bombas de efeito moral e balas de borracha. O serviço secreto havia chegado.</p>
+<p>Quando a fumaça baixou, consegui abrir a porta e rastejei para fora. Fazia muito frio, e a água gelada misturada ao vento intensificava essa sensação. Eu estava completamente sujo; vestir uma camisa branca fora uma péssima decisão da minha parte. Senti uma pata pesada sobre meu ombro e me virei.</p>
+<p>— Ivan! Graças a Deus! Você está bem?</p>
+<p>Era Vadim, o comandante do serviço secreto. Quase não pude reconhecê-lo. Poucos felinos tinham olhos verdes. Ele vestia o uniforme tático completo; não era possível ver nada de seu corpo, exceto o olhar.</p>
+<p>— Eu estou ótimo. Por que você está usando uma arma letal em uma manifestação, Vadim?</p>
+<p>— É apenas um fuzil de assalto, senhor. Tive autorização do presidente para usar.</p>
+<p>— Isso é...</p>
+<p>A fumaça das bombas de efeito moral fez efeito. Eu me sentia exausto, mal conseguia falar e meus olhos ardiam.</p>
+<p>— Venha comigo, senhor! Vamos sair daqui.</p>
+<p>Com as patas em meu ombro, ele me conduziu até um veículo com blindagem militar nível 3, enquanto os manifestantes atiravam coquetéis molotov em nossa direção.</p>
+<p>Aquele transporte era espaçoso e podia comportar até oito felinos, mas estávamos em apenas cinco.</p>
+<p>— Para onde vamos, Senhor Ivan?</p>
+<p>Ele me olhava pelo retrovisor enquanto pilotava.</p>
+<p>— Vamos para a minha casa, Vadim.</p>
+<p>Ele assentiu com a cabeça.</p>
+<p>— Sim, senhor.</p>
+<p>Ele virou à direita, em direção à minha casa. Mais cinco veículos com blindagem nível 3 faziam a nossa escolta. Os gritos de comemoração daqueles felinos me atingiam. Se pudessem, me carbonizariam vivo. Eles estavam revoltados pelos ataques terroristas e pela nova constituição. Mas a constituição não é um problema, e sim uma solução. Assim que o presidente se pronunciar sobre o ataque, as coisas vão mudar. O celular de Vadim começou a tocar; ele mexeu em seu bolso e atendeu.</p>
+<p>— Alô. Sim... eu estou com ele, senhor. Sim, senhor. Já estamos a caminho.</p>
+<p>Ele fez uma curva brusca, passando por cima da calçada e entrando na contramão. Logo em seguida, ligou as sirenes, e os civis abriram caminho.</p>
+<p>— Com que diabos você estava falando, Vadim? Por que tanta pressa?</p>
+<p>Ele tirou os olhos da rua e me encarou pelo retrovisor.</p>
+<p>— Era o presidente, senhor. Ele me disse que você precisa estar em Moscou dentro de três horas. De carro não chegaremos a tempo, então vamos utilizar o nosso helicóptero.</p>
+<p>Ainda estávamos na contramão da estrada; os carros se apertavam uns contra os outros para permitir a nossa passagem em meio a um trânsito intenso.</p>
+<p>— Ele irá se pronunciar sobre o ataque, Vadim?</p>
+<p>— Sim, senhor. É um dia que ficará marcado na história de nosso país.</p>
+<p>Enquanto falava, dirigia o mais rápido que podia entre os vãos dos carros. Chegamos até a base do serviço secreto, onde havia um helicóptero que nos aguardava. Levamos uma hora para chegar a um local a menos de dez quilômetros de distância. Assim que entramos no helicóptero, deparamo-nos com mais dois felinos carregando fuzis de assalto. A aeronave do serviço secreto era equipada com uma metralhadora. Dentro de poucos minutos, chegamos a Moscou, cortando todo aquele trânsito. O helicóptero pousou em frente ao grande salão felino, e mais agentes me esperavam. Pareciam muito temerosos. Havia agitação por todo o salão e muitos carros blindados. Era como se algo realmente grande estivesse prestes a acontecer. Atravessamos o saguão às pressas até chegar à sala presidencial. O presidente estava em pé, segurando algumas folhas.</p>
+<p>— Senhor presidente, Ivan Petrov está seguro.</p>
+<p>Ele tirou os olhos do papel e me encarou. O presidente sempre foi um felino rígido, mas dessa vez parecia diferente. Estava bravo, como se estivesse controlando um ataque de fúria. Colocou os papéis sobre a mesa e fixou o olhar em mim. Seus olhos cinzentos eram capazes de fazer qualquer felino sentir a sua autoridade.</p>
+<p>— Você tem me dado trabalho demais, Ivan. Você faz parte do Estado e não pode sair na rua sem segurança, ainda mais depois do atentado. Veja você...</p>
+<p>Ele apontou para a minha roupa, que estava suja e molhada. Eu realmente estava um caco.</p>
+<p>— Eu entendo que esteja preocupado, mas os cidadãos vão se sentir inseguros se eu aparecer com agentes armados. O serviço secreto está usando fuzis de assalto para ameaçar civis e...</p>
+<p>— CHEGA!</p>
+<p>Ele bateu a pata contra a mesa, fazendo um estrondo. Pegou um controle na gaveta e ligou no noticiário. A televisão estava no mudo, exibindo uma repórter em frente ao grande salão felino. A imagem trocou rapidamente para aquela fêmea que cuspiu em meu rosto. O presidente continuava me encarando de forma fixa.</p>
+<p>— É só isso que passa na televisão, Ivan. Estamos prestes a aprovar a nova constituição e você sai sem seguranças?</p>
+<p>— Senhor! Eu...</p>
+<p>Alguém bateu de forma tímida contra a porta.</p>
+<p>— Pode entrar.</p>
+<p>A porta se abriu, revelando uma felina jovem. Ela não era capaz de manter contato visual.</p>
+<p>— Senhor presidente... Vamos entrar no ar em cinco minutos.</p>
+<p>— Obrigado. Pode ir.</p>
+<p>Ela fechou a porta enquanto ele recolhia as suas folhas.</p>
+<p>— Quero que você fique longe das câmeras, Ivan. Vou deixar contigo nove felinos do serviço secreto que irão te acompanhar vinte e quatro horas por dia. Agora, tenho um discurso para fazer.</p>
+<p>Ele saiu da sala tranquilamente e caminhou até a imprensa. Antes que eu pudesse seguir o presidente, Vadim apareceu com uma bolsa e me entregou.</p>
+<p>— O que é isso?</p>
+<p>— É o seu terno, senhor. Já está passado.</p>
+<p>Assenti com a cabeça e me troquei o mais rápido que pude no banheiro. Tirei a sujeira que estava presa no meu pelo e retornei para ver o pronunciamento.</p>
+<p>Eu havia perdido uma parte do discurso. O presidente estava em pé, muito bem arrumado com o seu terno preto e gravata vermelha. Atrás dele estava a bandeira da Mãe Rússia; à sua frente, dezenas de repórteres e câmeras apontadas para o seu rosto. Todos pareciam segurar a respiração para ouvi-lo melhor; havia muita tensão no ar. O presidente olhou para baixo, respirou profundamente e encarou a câmera.</p>
+<p>— O que eu tenho a dizer me dói profundamente. Há três dias sofremos um dos maiores ataques terroristas. Perdemos cinco mil felinos naquela tragédia. É uma perda para a nossa nação. Uma tragédia em escala nacional. O nosso inimigo é diferente de tudo que já vimos antes. Eles são cruéis, assassinos sádicos e frios. Eles não se importam com a vida felina. Mas, diante de toda a nação, digo que eles não ficarão impunes. A nossa guerra será longa, mas venceremos a qualquer custo. Iremos caçá-los em todos os cantos; não restará pedra sobre pedra. O nosso inimigo se aproveita de manifestações e eventos culturais para atacar e gerar choque e terror. Não temam, pois o Estado está do lado de vocês. Iremos adiar todos os eventos culturais e manifestações. Todos aqueles que estiverem aglomerados serão considerados criminosos. Essa é uma medida provisória; logo estaremos todos juntos novamente.</p>
+<p>Devemos ser firmes, pois somos russos, e já vimos coisas piores em nossa história. Devemos ser fortes e ter esperança em um futuro melhor. E que Deus proteja a Rússia.</p>
+<p>Ele finalizou o discurso e recolheu as folhas. A reação da imprensa foi mista. Alguns estavam satisfeitos, enquanto outros pareciam temerosos. Alguns repórteres se levantaram e protestaram.</p>
+<p>— Isso é um absurdo em todos os níveis! O senhor está desrespeitando os direitos felinos!</p>
+<p>Alguns concordaram com a ideia e tentaram iniciar uma vaia contra o presidente, mas o serviço secreto retirou rapidamente aqueles repórteres da sala.</p>
+<p>— Nós temos perguntas, senhor presidente! Nos diga algo sobre a Droga de Gato!</p>
+<p>As vozes daqueles felinos foram perdendo força enquanto eram arrastados para fora. Um felino ao meu lado sussurrou:</p>
+<p>— Isso é o início de uma ditadura, Ivan.</p>
+<p>— Não é... fique tranquilo. As medidas serão provisórias. O nosso inimigo está infiltrado em nossa sociedade.</p>
+<p>Ele assentiu com a cabeça, visivelmente preocupado. Voltou os olhos para o paletó, tirou um pequeno bloco de notas, escreveu algo que eu não consegui ler e guardou. Aquele felino apertou a minha pata e saiu da sala. Logo em seguida, o presidente se retirou, acompanhado por cerca de doze agentes do serviço secreto. Aquele discurso foi um choque para a população que espalha cartazes mentirosos sobre o governo. Eles diziam que a guerra era falsa, e toda essa mentira era amplificada por uma mídia que não aprovava a nova constituição, pois perderia sua isenção fiscal. Mesmo com a força do serviço secreto, não era possível conter o descontentamento de mais de noventa e oito milhões de felinos. A população estava revoltada e com toda a razão; deveríamos reconquistar a fé deles. E isso só seria possível quando pegássemos todos os terroristas.</p>
+<p>Senti uma pata pesada bater contra as minhas costas.</p>
+<p>— Ministro?</p>
+<p>Virei rapidamente e me deparei com aquele felino de pelos laranjas. Ele estava com o seu uniforme militar, com todas as medalhas estampadas no peito. Sempre desfilava com elas de um lado para o outro. As suas glórias do passado justificavam a sua arrogância atual.</p>
+<p>— No que eu posso ser útil, Coronel?</p>
+<p>Ele deu três passos para trás e me encarou das patas traseiras até o topo da cabeça. Analisou-me durante dez segundos e depois voltou a falar com uma expressão de desprezo no rosto.</p>
+<p>— Você está horrível, Ivan. Parece que foi mordido por um cachorro.</p>
+<p>A satisfação de vida dele era pisar nos outros.</p>
+<p>— Eu tenho que aprender contigo, Anton. Não entendo como um felino como você pode estar sempre tão bem, mesmo com tantas responsabilidades sobre as costas.</p>
+<p>Um sorriso longo surgiu em seu rosto, e logo ele agarrou a minha pata com força.</p>
+<p>— Fico feliz que não tenham te linchado até a morte, Ivan.</p>
+<p>Perder um ministro como você seria uma tragédia sem igual. Mas eu não vim falar sobre isso... Vim falar da reunião que acontecerá dentro de uma hora no bunker do grande salão felino. Esteja lá. Ele se despediu com um pequeno aceno de cabeça enquanto se distanciava.</p>
+<p>Já era noite. Agora, dentro do bunker, eu aguardava uma reunião que deveria ter começado há três horas. O serviço secreto não havia permitido a minha saída e ninguém me falava nada; eu teria de dormir ali mesmo, no grande salão felino. Dentro daquele abrigo subterrâneo havia três militares armados com máscaras de caveira. O lugar era tão silencioso que eu podia ouvir as batidas do meu coração; também tinha um cheiro metálico e era gelado. No centro, repousava uma grande mesa de mármore azul cercada por várias cadeiras. O assento do presidente era o melhor e ficava na extremidade.</p>
+<p>O silêncio foi rasgado por passos apressados. A porta finalmente se abriu, revelando uma grande quantidade de felinos engravatados e militares. Eles conversavam entre si de forma frenética. Todos pareciam agitados, até que o presidente chegou e todos se calaram. Ele estava acompanhado de Anton, que logo sorriu ao me ver e puxou uma cadeira para se sentar ao meu lado. O presidente caminhou tranquilamente até a sua cadeira e nos encarou. Todos naquela sala pareciam nervosos, exceto ele.</p>
+<p>— Eu trouxe vocês aqui pois este é um cenário delicado para o nosso governo. Todos os presentes nesta sala desejam que a população fique bem, mas esses ataques terroristas estão acabando com o nosso país. A gestão governamental anterior permitiu que chegássemos a esse ponto.</p>
+<p>Boris apontou para Anton, que logo se levantou.</p>
+<p>— Segundo as informações do exército e do serviço secreto, temos quatro mil terroristas em nosso país. O nosso último atentado teve a colaboração de cinco terroristas e resultou na morte de cinco mil felinos.</p>
+<p>A proporção era assustadora. Se o governo resolvesse dar essa informação à mídia, haveria um pânico generalizado. Um dos militares entregou algumas fotos para Anton, que as jogou sobre a mesa. Tratava-se de imagens de um felino de pelo escuro e olhos vazios.</p>
+<p>— Esse é Maksim. O líder dos terroristas. Um lunático em busca de ceifar mais vidas. Ele é tão nojento e asqueroso quanto um cão.</p>
+<p>Alguns dos engravatados analisavam as fotos entre as patas. Maksim foi fotografado em vários momentos; em alguns deles, estava entrando em um blindado, segurando um fuzil de assalto, e havia uma imagem em que portava uma faca em suas patas.</p>
+<p>— Essas fotos estão sendo divulgadas pelo serviço secreto e pela mídia de forma massiva.</p>
+<p>O presidente assentiu com a cabeça e fez um gesto para que Anton se sentasse. Olhou para baixo, respirou fundo e voltou a me encarar.</p>
+<p>— Ivan Petrov.</p>
+<p>— Sim, senhor presidente.</p>
+<p>Um dos militares se aproximou e me entregou uma pasta com documentos, todos lacrados.</p>
+<p>— Precisamos da sua ajuda, Ivan. Você é o tipo de felino que sempre consegue aprovar os seus projetos. Precisamos passar essa nova constituição ou estaremos mortos. O serviço secreto tem relatórios que indicam que haverá um novo ataque, maior e mais destrutivo à nossa nação.</p>
+<p>— Senhor... Meus projetos são pequenos se comparados a uma nova constituição... não sei se eu...</p>
+<p>Ele estendeu a pata, impedindo-me de continuar a falar.</p>
+<p>— Basta, Ivan. Ou você está do nosso lado ou está contra nós. Tenho certeza de que você pode. Sei que deseja o cargo de presidente; minha reputação está gasta e eu posso favorecê-lo caso esteja disposto a me ajudar.</p>
+<p>— Não tenho interesse em seu cargo, senhor. Darei um jeito de aprovar essa nova constituição.</p>
+<p>Ele assentiu com a cabeça e voltou os olhos para os generais.</p>
+<p>— Qual é o planejamento de vocês?</p>
+<p>Um dos generais se levantou da cadeira. Parecia incerto do que iria dizer.</p>
+<p>— O nosso planejamento é eliminar Maksim, o líder terrorista. Sem ele, o grupo não terá uma direção a seguir.</p>
+<p>Também temos planos para congelar o dinheiro de ONGs de fachada que financiam a organização. A ideia é sufocá-los. Mas há um problema, senhor... Se congelarmos o dinheiro dessas instituições, teremos uma revolta popular ainda maior. Os felinos de classe social mais baixa serão os mais afetados por essa ação. O presidente esfregava os bigodes com a pata.</p>
+<p>— Estamos em um dilema. Como vocês planejam eliminar Maksim?</p>
+<p>— Temos três opções, senhor. A primeira é através de mísseis contra bases terroristas; a segunda é com um grupo de felinos caveira; e a nossa terceira opção é uma mistura de ambos os planos.</p>
+<p>Um sorriso surgiu no rosto do presidente, mas era um sorriso de insatisfação.</p>
+<p>— Esse é o pior plano que eu já ouvi, Alexei. O seu primeiro plano consiste em lançar mísseis que custam milhões em bases terroristas vazias que custam centavos. O seu segundo plano é igualmente ruim. Ele consiste em mandar a tropa mais letal do nosso país para o lugar mais pobre. Quantos inocentes você acha que morrerão em seu plano estúpido? Já não temos apoio popular e você me apresenta algo assim? Você quer que eu sofra um impeachment? Que decepção.</p>
+<p>O general voltou a se sentar em sua cadeira, transbordando raiva. Manteve os olhos fixos sobre o mármore azul da mesa. O presidente voltou a atenção para o ministro da saúde.</p>
+<p>— Senhor Sergei. O que descobrimos sobre a Droga de Gato?</p>
+<p>Ele se levantou rapidamente.</p>
+<p>— Trata-se de uma droga muito recente que chegou há pouco tempo em nosso país. Ela altera o comportamento social do felino, deixando-o mais agressivo, aumentando a sua tolerância à dor e fazendo com que despreze seus iguais. O número de homicídios por conta dessa substância só cresce com o passar do tempo. Temos relatórios de que essa droga foi criada pelos terroristas e está sendo usada em felinos periféricos para os seus testes. O propósito deles é fazer com que o Estado mate esses indivíduos. Dessa forma, o Estado se tornará o vilão da história, ou, como andam dizendo: o Leviatã.</p>
+<p>Todos tremeram ao ouvir aquela palavra.</p>
+<p>— Jamais repita essa palavra novamente. Você entendeu, Sergei?</p>
+<p>O ministro da saúde parecia amargamente arrependido por ter usado o termo.</p>
+<p>— Sim, senhor presidente. Jamais cometerei esse erro novamente.</p>
+<p>O presidente assentiu com a cabeça.</p>
+<p>— Quais são as medidas para conter a circulação dessa droga?</p>
+<p>— Temos uma sequência de planos que já estão implementados. Eles consistem em tirar felinos de situações de vulnerabilidade, campanhas antidrogas e remuneração financeira para quem denunciar o tráfico.</p>
+<p>O presidente olhou para baixo novamente e indagou:</p>
+<p>— Mais alguém deseja contribuir com essa reunião?</p>
+<p>Ele olhou nos olhos de cada felino, e ninguém se manifestou. Logo, voltou a falar.</p>
+<p>— Certo. Sendo assim, preciso de novos planos para atacar os terroristas. Não podemos ficar parados, devemos agir. A população deseja uma resposta à altura. Usem o serviço secreto se for preciso.</p>
+<p>Tomou um gole de água e me encarou.</p>
+<p>— Estamos contando com o seu apoio, Ivan Petrov.</p>
+<p>— Farei o meu melhor, senhor presidente.</p>
+<p>Ele assentiu com a cabeça de forma lenta.</p>
+<p>— Todos vocês estão dispensados.</p>
+<p>Lentamente, cada um dos felinos foi saindo daquela sala. O presidente foi um dos últimos a sair. Subimos de elevador e chegamos ao grande salão felino. Já era tarde da noite e eu estava exausto. Caminhei até a saída, mas um dos agentes do serviço secreto colocou as patas em meu peito, impedindo que eu fosse embora.</p>
+<p>— Tenho notícias que não são agradáveis, senhor. A sua casa está lotada de populares insatisfeitos, assim como o seu apartamento. Eles decidiram fazer um protesto no local. O serviço secreto não será capaz de defendê-lo lá. O senhor deve ficar aqui. Com uma das patas, ele tirou o telefone do bolso e me mostrou um vídeo feito de helicóptero pela corporação. Havia dezenas de populares em frente à minha residência. Eu teria de dormir ali.</p>
+<p>— Muito obrigado por me avisar.</p>
+<p>Ele assentiu com a cabeça de forma lenta.</p>
+<p>— Estou aqui para isso, senhor.</p>
+<p>Caminhei até uma sala que estava vazia, apaguei a luz e me deitei no sofá. Eu virava de um lado para o outro e não conseguia dormir. Alguma coisa estava me deixando ansioso. Eu precisava descobrir o que era. Com as costas apoiadas no sofá, pude ver a pasta de documentos que haviam me entregado. Tratava-se da nova constituição. Era aquilo que estava me roubando o sono. Rapidamente, acendi a luz e comecei a ler o material. Ele dizia:</p>
+<h4>A Lei da Ordem e da Sobrevivência</h4>
+<h4>Preâmbulo da Eficiência</h4>
+<p>Considerando que a segurança e a estabilidade da Mãe Rússia são o alicerce de toda e qualquer prosperidade; considerando que a ameaça terrorista exige uma resposta calibrada e eficiente, que priorize a integridade do coletivo sobre o desejo individual; considerando que a ordem é a condição para a vida, a liberdade e a busca pela utilidade;</p>
+<p>A Assembleia Geral, sob a liderança do Presidente Boris e a consultoria técnica do Ministro da Justiça, Ivan Petrov, proclama a presente Nova Constituição Felina (NCF), que estabelece os limites e deveres para a sobrevivência e o progresso da espécie.</p>
+<h4>CAPÍTULO I: DA ORDEM E DA SEGURANÇA</h4>
+<p class="art">Artigo 1º (Utilidade) Todo felino nasce com a capacidade de ser útil e deve agir em relação aos outros com o espírito de cooperação para a ordem. A utilidade é a métrica máxima de valor social.</p>
+<p class="art">Artigo 2º (Igualdade Condicional) Todos os felinos são iguais perante a lei e têm direito à proteção, condicionada ao seu estrito cumprimento dos deveres para com o Estado. Nenhuma distinção será feita, exceto aquelas necessárias para a manutenção da segurança e da estabilidade.</p>
+<p class="art">Artigo 3º (Vida e Segurança) Todo felino tem direito à vida e à segurança pessoal, desde que não se torne um vetor de caos. A segurança do coletivo sempre prevalece sobre a liberdade individual.</p>
+<p class="art">Artigo 4º (Liberdade Condicional) A liberdade de locomoção, residência e expressão é temporariamente suspensa ou estritamente limitada em áreas e momentos em que a segurança do Estado ou o combate ao terrorismo o exijam. O direito de ir e vir só é garantido quando a ameaça é contida.</p>
+<p class="art">Artigo 5º (Detenção) O Estado tem o direito de deter e isolar qualquer felino que represente uma probabilidade estatística de risco à ordem pública, com base em evidências de comportamento, associação ou histórico. A presunção de inocência é mitigada pela necessidade de prevenção de risco.</p>
+<h4>CAPÍTULO II: DOS DEVERES E LIMITAÇÕES</h4>
+<p class="art">Artigo 6º (Fé e Crença) A liberdade de pensamento e de consciência é reconhecida, desde que não se manifeste em atos que questionem ou ameacem a autoridade do Estado.</p>
+<p class="art">Parágrafo Único: A manifestação de fé ou crença em público é proibida se causar divisão, incitar o questionamento da ordem ou desviar a atenção da utilidade coletiva. Qualquer culto deve ser registrado e monitorado pelo Estado.</p>
+<p class="art">Artigo 7º (Expressão) Todo felino tem o direito de ter opinião, mas a expressão dessa opinião é limitada pela necessidade de manter a moral, a ordem pública e a coesão social.</p>
+<p class="art">Parágrafo Único: A busca, o recebimento e a transmissão de informações e ideias são restritos para evitar a propagação de ideologias de caos ou de qualquer conteúdo que critique a Nova Constituição Felina.</p>
+<p class="art">Artigo 8º (Reunião e Associação) A liberdade de reunião e associação é proibida se o objetivo não for a utilidade produtiva ou a cooperação estritamente controlada. Qualquer reunião de mais de três felinos fora de locais de trabalho ou moradia deve ser previamente autorizada e monitorada pelo Estado.</p>
+<p class="art">Artigo 9º (Propriedade e Trabalho) Todo felino tem direito à propriedade e ao trabalho, desde que o uso de sua propriedade e a escolha de seu ofício contribuam para a eficiência econômica e a força da Mãe Rússia. A propriedade pode ser confiscada se for considerada um recurso subutilizado ou um risco à segurança.</p>
+<h4>CAPÍTULO III: DA SUPREMACIA DA ORDEM</h4>
+<p class="art">Artigo 10º (Deveres Primários) Todo felino tem o dever primário de servir à comunidade e ao Estado. O pleno desenvolvimento da personalidade é secundário em relação à manutenção da ordem e da segurança.</p>
+<p class="art">Artigo 11º (Limitações) O exercício de todos os direitos e liberdades está sujeito às restrições determinadas pela lei e pela necessidade de combater o terrorismo. Tais limitações não são temporárias, mas vigentes enquanto a ameaça à ordem persistir.</p>
+<p class="art">Artigo 12º (Interpretação) Nenhuma disposição desta Constituição pode ser interpretada como o reconhecimento a qualquer felino, grupo ou organização do direito de exercer atividade que vise à destruição da ordem, da segurança ou da estabilidade da Mãe Rússia. A interpretação final de todos os artigos cabe exclusivamente ao Ministro da Justiça.</p>
+<p>Proclamada em nome da Ordem e da Sobrevivência. Mãe Rússia, outubro de 2025.</p>
+<p>Ao terminar de ler o documento, pude entender a dimensão daquele impasse. Aprovar essa nova constituição era um problema terrível. Nenhum felino a aceitaria, mas eles precisavam aceitar. Como eu poderia aprovar um regime assim? Apertei os olhos e saí da sala onde iria dormir. Já era de madrugada e eu precisava de uma solução. Exausto, percebi que não iria conseguir pensar em nada naquele estado mental; iria descansar e, pela manhã, voltaria com uma saída. Voltei para a sala e apaguei no sofá. Uma pata pesada batia sobre o meu ombro em uma tentativa desesperada de me acordar, enquanto dizia:</p>
+<p>— Ivan Petrov!</p>
+<p>Assim que abri os olhos, deparei-me com nove agentes do serviço secreto. Todos armados com fuzis de assalto.</p>
+<p>— O que está acontecendo?</p>
+<p>— Há uma manifestação violenta do lado de fora do grande salão, Ministro. Temos de sair daqui o mais rápido possível.</p>
+<p>Ele segurou o meu braço de forma firme e me arrancou do sofá. Saímos do cômodo o mais rápido que podíamos e entramos em um corredor em direção à saída. Eu ainda estava sonolento quando a porta principal foi colocada abaixo pelos manifestantes. Todos eles vestiam preto e estavam mascarados. O serviço secreto usou bombas de efeito moral em uma tentativa de contê-los, mas nada adiantava. Corríamos o mais rápido que podíamos.</p>
+<p>— Para onde estamos indo!?</p>
+<p>— Estamos indo até o heliponto, Ministro. Tem um helicóptero te aguardando. Teremos de subir pelas escadas, pois tenho notícias de que os manifestantes estão iniciando um incêndio; não podemos ir de elevador ou poderemos ficar presos lá.</p>
+<p>Ele abriu a porta que dava acesso às escadas e subimos o mais rápido que podíamos. Alguns manifestantes corriam atrás de nós enquanto gritavam:</p>
+<p>— VERMES ENGRAVATADOS!</p>
+<p>— COLOCAREMOS FOGO EM TODOS VOCÊS!</p>
+<p>— ABAIXO A DITADURA!</p>
+<p>Alguns deles atiravam pedras que haviam guardado nos bolsos para aquela ocasião. Quando finalmente chegamos ao heliponto, apenas três felinos tiveram fôlego para subir aqueles degraus correndo até o fim. Senti uma dor aguda em meu braço e, quando me virei para ver o que era enquanto corria, pude ver um longo corte aberto. Um daqueles felinos carregava uma faca entre as patas. O serviço secreto disparou com munição letal contra o manifestante, o que fez com que os outros dois parassem de correr atrás de nós. Isso nos deu tempo para chegar ao helicóptero.</p>
+<p>— ENTRE! NÃO TEMOS MUITO TEMPO!</p>
+<p>Metade dos agentes do serviço secreto entrou no helicóptero junto a mim, enquanto a outra metade aguardava uma nova aeronave. Assim que o veículo levantou voo, pude ver a dimensão do confronto. As ruas largas próximas do grande salão felino estavam abarrotadas. Aquela era a maior manifestação em toda a história da Mãe Rússia. Parte do salão já ardia em chamas, e o prédio que outrora fora branco agora se tornava negro pela fuligem e pela fumaça.</p>
+<p>— Isso é histórico, senhor!</p>
+<p>— O que é histórico?</p>
+<p>— Jamais conseguiram invadir o grande salão felino! Até a tropa caveira teria dificuldade para entrar lá. Esse lugar foi projetado por engenheiros militares. Foi pensado para aguentar o ataque de uma nação inimiga. Os melhores agentes defendem esse lugar com a própria vida. Além disso, as ruas são largas justamente para que a população não consiga fazer grandes manifestações!</p>
+<p>Mas veja... eles são milhões. E...</p>
+<p>Um dos membros do serviço secreto o encarou, interrompendo-o.</p>
+<p>— Precisamos cuidar do seu braço, senhor.</p>
+<p>Ele carregava um kit de primeiros socorros. Rapidamente, tirou soro fisiológico da bolsa e gaze estéril para limpar a ferida e estancar o sangue.</p>
+<p>— Fique tranquilo, senhor. Foi apenas um corte superficial.</p>
+<p>Ele colocou um curativo em meu braço e o enfaixou com agilidade.</p>
+<p>— Para onde estamos indo?</p>
+<p>O piloto virou a cabeça para me responder.</p>
+<p>— Estamos indo para a casa do presidente. Esse é o único lugar seguro, senhor.</p>
+<p>Estávamos voando havia mais de duas horas seguidas. Eu não tinha a menor ideia de que o presidente possuía uma casa tão afastada do grande salão felino. Eu não conseguia deixar de pensar naquele cidadão baleado. Eu entendo que ele estava raivoso, mas aquilo não precisava acabar daquela forma. Mas algo me chamava ainda mais a atenção: como civis foram capazes de invadir o grande salão? Havia agentes treinados em todos os cantos. Foi uma falha de segurança?</p>
+<p>Esses pensamentos foram dissolvidos pela perda gradual de altitude do helicóptero. Finalmente havíamos chegado; estávamos descendo sobre um grande heliponto que ficava dentro de um condomínio fechado, cercado por uma mata densa. A aeronave finalmente tocou o solo, e um dos agentes abriu a porta.</p>
+<p>— Venha comigo, senhor!</p>
+<p>Aquele felino me estendeu a pata, ajudando-me a descer. Ele fez um gesto para que eu o seguisse, e o restante da equipe se dispersou. Passamos por um gramado muito bem cuidado em direção à maior residência. Aquela grama havia sido cortada há pouco tempo, pois eu ainda podia sentir o cheiro característico. O céu continuava nublado, um dia típico na Mãe Rússia. O agente abriu a porta, revelando o interior da casa. Ela possuía dois andares e era imensa. Talvez fosse tão grande quanto o próprio salão felino; suas paredes eram brancas, havia dezenas de quadros pendurados e o piso brilhava. Tudo era extremamente limpo e organizado.</p>
+<p>— Onde está o presidente?</p>
+<p>— Ele está trabalhando em seu escritório no segundo andar, Ministro. Ele odeia ser interrompido, então sugiro que o senhor tente descansar um pouco. Se precisar de qualquer coisa, o serviço secreto estará à sua disposição.</p>
+<p>Ele colocou a pata dentro do colete tático e tirou de lá os documentos da nova constituição que eu havia deixado próximos ao sofá no grande salão felino.</p>
+<p>— Sinta-se em casa, senhor.</p>
+<p>Ele estendeu a pata, cumprimentando-me, e logo saiu da residência. Dentre todos os quadros pendurados na parede, um deles me chamou extrema atenção e tive de me aproximar mais para ver melhor. Senti uma pequena pata puxar a minha roupa. Baixei os olhos e pude ver uma pequena felina. Eu mal tinha percebido a sua aproximação.</p>
+<p>— O que você está olhando?</p>
+<p>Seus olhos eram verdes e ela tinha um laço rosa na cabeça, o que contrastava com a cor do seu pelo cinza, mas combinava com o seu vestido, que também era rosa.</p>
+<p>— Eu estou vendo o quadro de Vladimir Rurik. E quem seria você?</p>
+<p>— Eu sou a sobrinha do presidente, Boris. E quem seria esse Vladimir Rurik?</p>
+<p>Ela enfatizou a palavra "presidente" com um sorriso nos lábios. Sentia orgulho do seu tio.</p>
+<p>— Ainda não ensinaram quem ele é na sua escola?</p>
+<p>— Ainda não... Você pode me contar?</p>
+<p>Ela não parava quieta nem por um segundo, trocando o peso de seu corpo de uma perna para a outra.</p>
+<p>— Vladimir Rurik foi um grande general moderno. Com apenas dezenove anos de idade, invadiu e conquistou toda a Ásia, tornando a Mãe Rússia o maior país do mundo. Hoje, não dependemos de nenhuma outra nação; tudo é feito pela Mãe Rússia para o conforto de seus filhos. Suas estratégias no campo de batalha eram brilhantes. Seu pelo laranja e o seu olhar destemido fascinavam as tropas.</p>
+<p>— O que aconteceu com ele?</p>
+<p>— Morreu no campo de batalha.</p>
+<p>Ela parecia interessada na história.</p>
+<p>— Por que ele invadiu toda a Ásia?</p>
+<p>— Porque a Mãe Rússia precisava de mais espaço.</p>
+<p>— O que há na África?</p>
+<p>— Não há nada lá. Nenhum felino jamais sobreviveria a um calor tão intenso. É impossível cultivar qualquer coisa naquele continente.</p>
+<p>— E a Europa? Por que ninguém fala dela?</p>
+<p>— Ela é um trauma coletivo. Foi arrasada depois que uma bomba atômica explodiu acidentalmente, com milhões de felinos mortos. O solo ainda se encontra radioativo e irá permanecer assim por mais de cem anos.</p>
+<p>Aquela pequena felina pareceu ligeiramente incomodada com o assunto. Voltou os olhos para o chão e depois os ergueu para mim novamente.</p>
+<p>— Você quer assistir desenho comigo? Boris é um ótimo tio e presidente, mas ele está sempre ocupado. Eu não tenho muitos amigos.</p>
+<p>Ela falava com uma sinceridade difícil de se ver, e havia lágrimas contidas em seus olhos.</p>
+<p>— Claro.</p>
+<p>Ela segurou a minha pata e me conduziu até uma sala cheia de livros, onde havia uma televisão no centro. Rapidamente, ligou o aparelho e colocou em um canal infantil.</p>
+<p>Agora, sentado no sofá daquela mesma sala, eu tentava compreender tudo o que estava acontecendo. Não sabia que atitude tomar e isso era assustador. Sempre tive uma resposta na ponta da língua, mas dessa vez era diferente. Aquela filhote ainda estava assistindo ao desenho, completamente hipnotizada, e isso já fazia mais de três horas. Ela jamais entenderia os problemas de superlotação que estávamos sofrendo; tudo era mais simples no mundo dela. Uma vida tranquila, onde assistir desenhos por mais de três horas seguidas não tinha consequências reais. A porta se abriu e alguém entrou. Seus passos eram lentos, quase tímidos. Pensei que fosse alguém do serviço secreto, mas me enganei. Era o presidente. Usava uma jaqueta militar e calça jeans preta. Tocou em meu ombro e se sentou ao meu lado. Seu rosto era inexpressivo. Eu nunca tinha visto o presidente daquela forma.</p>
+<p>— Você está bem, Ivan?</p>
+<p>— Sim, senhor.</p>
+<p>— Não precisa me chamar de senhor aqui. Estamos entre amigos.</p>
+<p>Assenti com a cabeça enquanto ele respirava fundo. Provavelmente iria me colocar contra a parede e exigir uma ação, mas eu não tinha nenhuma para oferecer.</p>
+<p>— O Estado como conhecemos irá cair. Eu não sei por quanto tempo mais serei o presidente. Os felinos estão revoltados. O nosso povo é forte; ele vai à luta e faz o impossível. Eles não têm medo. A Mãe Rússia produziu os maiores felinos de toda a nossa história. Os maiores pensadores, arquitetos, generais, políticos e artistas vieram do solo russo. Nós entendemos o caminho da dor. Terei de renunciar à presidência e indicar você ao cargo. Gostaria que estivéssemos em uma situação mais favorável, mas, pelo andar da carruagem, isso é impossível.</p>
+<p>— Boris, eu...</p>
+<p>Fui brutalmente interrompido pela vinheta do plantão da GI. Aquela música só tocava quando uma tragédia nacional acontecia. O presidente olhava perplexo para a televisão. A imagem do desenho foi substituída por um felino de terno, que parecia ter se arrumado às pressas.</p>
+<p>— É com imensa dor no coração que venho informar que sofremos o ataque mais cruel e sujo de toda a nossa história.</p>
+<p>A imagem do repórter foi cortada para carros pegando fogo em meio a muita fumaça. Havia cadáveres felinos espalhados pelo chão e gritos de agonia. Essas imagens eram exibidas enquanto ele falava:</p>
+<p>— Os terroristas usaram bombas e fósforo branco. Isso é...</p>
+<p>Eu não podia acreditar no que estava ouvindo. Fósforo branco? O nome químico ecoou na sala, um som frio e técnico que contrastava com os gritos da televisão. O fósforo branco não era uma arma química, mas uma arma incendiária. A distinção era irrelevante para o horror. O presidente Boris cambaleou para trás, mas eu permaneci imóvel, processando a informação. O fósforo branco é um material ceroso que queima ao contato com o oxigênio. Ele adere à pele, ao pelo, à carne, e continua a queimar até que seja completamente consumido ou que o suprimento de oxigênio seja cortado. A água não o apaga; apenas o resfria temporariamente. Ao secar, ele reacende.</p>
+<p>As imagens na tela ganharam um novo e terrível significado. Os felinos não estavam apenas queimando; eles estavam sendo consumidos por dentro. O calor da reação química era tão intenso que podia penetrar a carne e o osso, causando necrose tecidual e falência orgânica. Os gritos não eram de dor superficial, mas do horror químico de ter o próprio corpo transformado em combustível. O repórter, com a voz embargada, tentava continuar, mas a imagem de um filhote felino com a pele derretendo silenciou o presidente.</p>
+<p>— O que faremos?</p>
+<p>A voz de Boris era um sussurro quebrado.</p>
+<p>— A renúncia não é uma opção, Boris. A fraqueza é o que os terroristas esperam. Não podemos nos dar ao luxo de ser fracos agora. A Mãe Rússia precisa de um líder forte. Não podemos ficar sentados no sofá enquanto o povo carboniza vivo. Vamos às ruas ajudar os nossos irmãos felinos.</p>
+<p>— Seremos espancados e mortos pelo povo. Ou, talvez, iremos morrer antes, vítimas das explosões e do fósforo branco.</p>
+<p>— Então que seja! Estamos aqui para servir o povo. E se o povo morre, nós também morremos.</p>
+<p>Ele assentiu com a cabeça.</p>
+<p>— Irei reunir o máximo de ajuda que conseguir. Partiremos em dez minutos.</p>
+<p>Levantou-se rapidamente e saiu da sala; eu o acompanhei. Subimos até o segundo andar, onde ele pegou um telefone vermelho, apertou algumas teclas e aguardou.</p>
+<p>— Sim, aqui é o presidente. Preciso de força militar e civil para lidarmos com essa tragédia; traga todos os felinos que conseguir. Vamos usar os nossos estádios de futebol para abrigar os feridos, os nossos leitos acabarão logo. Declare alerta máximo e convoque todos os profissionais da saúde.</p>
+<p>Ele soltou o telefone sobre a mesa e caminhou apressadamente para fora da sala. O seu andar rápido se transformou em uma corrida pelo gramado. Virou à direita até uma casa mais modesta e abriu a porta, revelando Vadim, que estava comendo. Assim que percebeu a presença do presidente, o comandante se levantou tão rápido que derrubou o próprio prato no chão.</p>
+<p>— Preciso que você acione todos os agentes do serviço secreto, Vadim. Vamos precisar de todo o apoio que conseguirmos. Dê prioridade aos felinos que têm experiência na área da saúde.</p>
+<p>— Sim, senhor!</p>
+<p>— Precisaremos que o helicóptero esteja pronto o mais breve possível.</p>
+<p>— Vou resolver isso agora.</p>
+<p>Vadim rapidamente pegou o celular e fez dezenas de ligações de forma frenética. Em menos de sete minutos, estávamos prontos para voar. Em meio à equipe do serviço secreto, aquela pequena felina se destacava. Seus olhos estavam cheios de lágrimas e ela tentava conter o choro a qualquer custo. Com a voz embargada, pediu:</p>
+<p>— Vocês deveriam ficar... Eu não quero ficar sozinha...</p>
+<p>Sensibilizado com a situação, o presidente Boris se ajoelhou diante da sobrinha.</p>
+<p>— Devemos ir. O povo precisa de nós.</p>
+<p>Lágrimas começaram a escorrer do rosto dela, e ele as secou gentilmente com a pata.</p>
+<p>— Vai ficar tudo bem.</p>
+<p>— Apenas me... prometam que irão voltar vivos...</p>
+<p>— Eu prometo. Iremos voltar vivos.</p>
+<p>Ela me encarou, buscando uma resposta da minha parte. Concordei com a cabeça. Uma agente jovem rapidamente a pegou no colo e a levou de volta para dentro de casa.</p>
+<p>— O helicóptero está pronto, senhor! Vamos partir agora.</p>
+<p>Subimos na aeronave e, enquanto decolávamos, a filhote continuava acenando lá de baixo. O piloto fez um gesto indicando que deveríamos colocar os fones de ouvido para ouvi-lo sobre o barulho das hélices.</p>
+<p>— Faremos uma viagem de dez minutos até Vasily. Ele está coordenando o resgate das vítimas. É uma honra pilotar para o presidente e para o ministro da justiça; é uma pena que seja em um momento tão ruim como este.</p>
+<p>Assentimos com a cabeça enquanto ele nos encarava. Ele voltou a atenção para a frente, e o helicóptero ganhou altitude, avançando rasgando os céus.</p>
+<p>Enquanto nos aproximávamos do campo de futebol, pude ver o tamanho do desastre. Boa parte da cidade ardia em chamas; havia uma cortina de fumaça branca densa, ocasionada pelo fósforo. E os gritos de agonia... Era como estar no inferno. Finalmente, o helicóptero chegou ao estádio e foi perdendo altitude lentamente até tocar o solo.</p>
+<p>Havia dezenas de militares, enfermeiros, médicos e profissionais da saúde. Também havia leitos improvisados por toda parte. As vítimas do fósforo branco não paravam de chegar. Um felino vestindo um uniforme vermelho se aproximou de nós enquanto descíamos. Ele tirou a boina em um ato de respeito.</p>
+<p>— Boa tarde, senhores. É uma honra estar diante do presidente e do ministro da justiça. Vocês são felinos extremamente importantes para a nossa nação. Precisamos de esperança. Precisamos de apoio moral.</p>
+<p>— Estamos aqui para ajudar no que for preciso. Iremos atuar no resgate das vítimas desta tragédia; apenas nos diga o que devemos fazer.</p>
+<p>Vasily me olhou assustado, como se tivesse visto um cachorro. Provavelmente, considerava a minha ideia um absurdo.</p>
+<p>— Senhor Ministro... Veja bem... há bombas espalhadas por todos os lugares e muito fósforo branco. Nós não podemos...</p>
+<p>— Eu estou ciente de todos os perigos. A nação precisa de nós! Não temos tempo para isso!</p>
+<p>Ele encarou o presidente por alguns segundos, chocado com o que acabara de ouvir. Mas, logo, recolocou a boina na cabeça e me encarou. Seus olhos haviam se tornado mais firmes e decididos.</p>
+<p>— Venham comigo, senhores.</p>
+<p>Caminhamos rapidamente, desviando de dezenas de leitos e ouvindo os felinos gritarem em agonia, até o vestiário onde normalmente os jogadores se trocavam, mas que agora servia como dispensa de material médico. Ao chegarmos, ele entregou uma grande bolsa laranja que estava no chão, contendo os equipamentos.</p>
+<p>— Agora cada um de vocês possui os Equipamentos de Proteção Individual (EPIs) adequados. Têm luvas de nitrila, essenciais para evitar o contato direto com as partículas e a absorção sistêmica. Jamais usem as de látex, pois o fósforo pode derretê-las. Também há óculos de proteção; esse equipamento os resguardará contra a fumaça irritante e as partículas em suspensão. Por fim, máscaras respiratórias para evitar a inalação dos óxidos de fósforo. E uma roupa impermeável vermelha, que atuará como barreira contra a água de irrigação contaminada e o contato com as vestes das vítimas.</p>
+<p>— Como vocês estão fazendo para resgatá-los?</p>
+<p>— Iremos precisar de mais socorristas. Felinos que possam trazer as vítimas aqui para dentro. Assim que chegam aqui, as chances de sobrevivência aumentam significativamente. O tratamento é uma corrida contra o tempo para interromper a reação de oxidação e remover o agente químico antes que o dano tecidual se torne irreversível. O nosso foco primário é a neutralização da queima. A água não apaga o fósforo, mas o resfria, embora corra o risco de espalhar partículas. Por isso, nosso método principal é a exclusão de oxigênio através de uma imersão total. A vítima deve ser imersa em água ou coberta com um material úmido, como areia, lama ou um cobertor molhado, para cortar o suprimento de oxigênio. Isso interrompe a reação química imediatamente. Vou designar uma equipe de socorristas para trabalhar junto com vocês. Agradeço imensamente o apoio. Creio que, em toda a história da Mãe Rússia, nunca houve um presidente ou um ministro da justiça que tomassem as dores do povo para si mesmos da forma como vocês estão fazendo agora. Muito obrigado.</p>
+<p>Ele apertou nossas patas de forma firme e saiu do vestiário. Assim que terminamos de vestir todos os EPIs necessários, uma equipe de três felinos chegou ao local. Todos usavam uniformes vermelhos, o que facilitava a identificação em meio ao caos. Iríamos trabalhar juntos em prol da segurança do nosso povo. Nossa equipe utilizava uma caminhonete azul; por ser um veículo forte, conseguia transportar mais vítimas do que um carro convencional. Outras frentes de resgate utilizavam caminhões militares, carros do corpo de bombeiros e ambulâncias. Também havia civis tentando ajudar de forma voluntária. A imagem lá fora era grotesca. O piloto acelerava o máximo que podia, com a sirene ligada, desviando de carros destruídos e casas em chamas. O cheiro era insuportável: assemelhava-se ao odor de alho, mas, logo em seguida, parecia esgoto. Era repulsivo. Tudo era extremamente quente; mesmo com o vento forte, o calor não diminuía. Era como estar dentro de um forno. Aquela sensação asfixiante iria se intensificar com aquilo que eu estava prestes a ver. Tratava-se de uma família de quatro felinos carbonizando viva. Fizemos o máximo que podíamos para salvá-los, mas foi inútil. Nenhum deles conseguiu sobreviver. Havíamos chegado tarde demais, mas não podíamos parar agora. Precisávamos encontrar mais vítimas, felinos que ainda tivessem salvação.</p>
+<p>A caminhonete parou bruscamente quando uma fêmea correu em nossa direção. Partes do seu pelo pegavam fogo; rapidamente, um dos socorristas jogou uma toalha molhada sobre ela para cortar o oxigênio.</p>
+<p>— HÁ MAIS FELINOS SEGUINDO ESSA DIREÇÃO!</p>
+<p>VOCÊS PRECISAM NOS AJUDAR!</p>
+<p>Ela usou a pata para apontar para a frente. Havia um problema enorme: não era possível avançar com a caminhonete, pois as pistas estavam bloqueadas por veículos abandonados. Se quiséssemos chegar até as vítimas, teríamos de ir a pé. Um dos socorristas tomou uma decisão rápida. Pegou uma ferramenta pesada na caçamba e forçou a abertura de um hidrante à nossa esquerda. Tirou algumas bolsas extras do veículo e encarou o parceiro.</p>
+<p>— Leve essa felina e o presidente de volta para o estádio e depois retornem para cá. Esse será o nosso ponto de encontro.</p>
+<p>Vamos trazer as vítimas até este hidrante e vocês as levarão até a base médica. Entendeu, Pyotr?</p>
+<p>Ele assentiu com a cabeça, e logo entraram na caminhonete junto com aquela felina, que ainda gritava em agonia. O socorrista que ficou para trás fixou o olhar em mim.</p>
+<p>— Eu me chamo Ruslan, Ministro. Teremos muito trabalho pela frente. Pegue isso.</p>
+<p>Ele me entregou uma das bolsas que carregava nas costas. Iniciamos uma corrida em direção aos gritos, passando por dezenas de carros abandonados e por cadáveres de felinos que já haviam sucumbido.</p>
+<p>Já era madrugada, e o meu corpo estava exausto. Perdi as contas de quantos civis Ruslan e eu havíamos socorrido. Envolvíamos as vítimas em cobertores molhados e depois as arrastávamos até aquele hidrante, que jorrava água sem parar. Daquele ponto em diante, elas eram colocadas na caminhonete e transportadas.</p>
+<p>Estávamos levando mais um felino gravemente ferido até o hidrante quando um grito infantil me atingiu as orelhas. Olhei para Ruslan, e ele assentiu com a cabeça. Corri o mais rápido que pude na direção do som até chegar a um carro que pegava fogo. Patas pequenas batiam contra o vidro de dentro para fora com toda a força, em um ato de puro desespero.</p>
+<p>— ME TIRE DAQUI! EU NÃO QUERO MORRER AQUI!</p>
+<p>Tentei puxar a maçaneta, mas foi inútil. As portas estavam travadas. Forçá-las com as patas também não deu resultado. Eu teria de quebrar a janela.</p>
+<p>— POR FAVOR, ME TIRE DAQUI!</p>
+<p>Em um ato desesperado, soquei o vidro com as minhas patas várias e várias vezes, ignorando a dor, até que ele finalmente estourou. Assim que a janela cedeu, puxei aquela filhote para fora do veículo.</p>
+<p>O meu mundo pareceu congelar quando a reconheci. Era a mesma filhote que havia sorrido e acenado para mim pela janela do ônibus no dia da entrevista. O pelo escuro, com aqueles fios brancos no bigode, agora estava chamuscado. Suas roupas eram apenas trapos derretidos, e parte do seu rosto havia sido severamente queimada.</p>
+<p>Enrolei a menina em uma toalha molhada e corri com ela até o hidrante, enquanto ela apertava a minha pata com força.</p>
+<p>— Eu não quero morrer aqui... Não desse jeito... por favor, me ajuda.</p>
+<p>Ela repetia isso em meio a soluços e um choro amargo que rasgava a alma. A cada segundo que se passava, a voz dela parecia ficar mais fraca. Por isso, ignorei a fumaça e o calor e corri ainda mais rápido pelo labirinto de carros abandonados.</p>
+<p>— Fique tranquila. Você vai ficar bem.</p>
+<p>Em meio à crise de choro, ela murmurou:</p>
+<p>— Você me promete?</p>
+<p>— Eu prometo.</p>
+<p>Finalmente chegamos ao hidrante, onde mais dois felinos feridos aguardavam resgate. Por um golpe de sorte, a caminhonete azul despontou na fumaça segundos depois. Ajudei a colocar as vítimas na caçamba e, assim que deitei cuidadosamente aquela pequena filhote no espaço seguro, Ruslan segurou o meu ombro. Seus olhos indicavam que ele estava assustado.</p>
+<p>— Suas patas estão sangrando, Ivan.</p>
+<p>Olhei para as minhas patas e pude ver o tamanho do estrago. Eu não havia percebido que estava sangrando até ele me alertar. Cacos de vidro ainda estavam cravados nelas.</p>
+<p>— Você precisa sair daqui agora, Ivan! Está perdendo muito sangue.</p>
+<p>— Eu não posso, Ruslan. Ainda há muitas vítimas que precisam de ajuda. Eu tenho que ajudar e...</p>
+<p>Ele apertou meu ombro com força enquanto falava com firmeza:</p>
+<p>— Você não vai conseguir ajudar ninguém se morrer no meio do processo! Se quiser mesmo ajudar, você deve ir ao estádio e cuidar das suas feridas! Você pode ter sido contaminado com fósforo branco! Você já fez o suficiente, Ministro.</p>
+<p>— Você tem certeza, Ruslan?</p>
+<p>— Sim, eu tenho! Agora saia daqui!</p>
+<p>Entrei na parte de trás da caminhonete junto com aquela filhote. O veículo era um inferno móvel. O cheiro de carne queimada e o odor químico do fósforo branco eram sufocantes. A criança estava em meu colo, e seu corpo pequeno tremia. Eu a segurava com a pata esquerda; a direita estava dormente, pulsando com a dor dos cortes e a ameaça silenciosa do fósforo.</p>
+<p>— Isso dói muito...</p>
+<p>— Eu sei... mas você vai ficar bem.</p>
+<p>A caminhonete ziguezagueava pela cidade em colapso. O caos era total. Carros abandonados, pilhagens, felinos correndo sem direção. A Mãe Rússia havia fracassado em proteger os seus filhos. Eu havia fracassado como ministro.</p>
+<p>Finalmente chegamos ao estádio. A visão era a de um campo de concentração improvisado. O gramado, antes sagrado para o esporte, estava coberto por macas, cobertores e felinos feridos. O ar estava pesado com o cheiro de antissépticos e de desespero. Pyotr abriu a tampa traseira da caminhonete.</p>
+<p>— Leve-a para a triagem, Ivan. E depois, cuide de você.</p>
+<p>Eu desci, segurando a filhote. A dor nas minhas patas era apenas um ruído de fundo. A maior prioridade era ela. A triagem era um caos organizado. Felinos em uniformes médicos, com máscaras e luvas, moviam-se com a precisão de um algoritmo. Entreguei a criança a uma felina de jaleco. Ela a segurou, mas a pequena agarrou a minha pata; o aperto era fraco.</p>
+<p>— Você vai ficar bem.</p>
+<p>Sussurrei isso numa tentativa de acalmá-la e, lentamente, ela soltou a minha pata. Aquela médica me empurrou para a área de descontaminação.</p>
+<p>— Você está sangrando, Ministro. E pode estar contaminado. Vá para a triagem de socorristas.</p>
+<p>Olhei para a pequena felina por uma última vez enquanto ela era levada para o interior das tendas médicas. Caminhei até a área de descontaminação. O estádio de futebol, símbolo da união e da força russa, era agora o cemitério da ordem. Tudo isso em apenas um único dia.</p>
+<p>Ruslan estava certo. Eu havia sido contaminado com o fósforo branco; em algum momento, tive certeza disso através da luz ultravioleta. Por um golpe de sorte, eu não havia sido carbonizado. Após a descontaminação, eles cuidaram dos meus ferimentos. Peguei novos EPIs no vestiário e, quando estava prestes a sair do estádio para socorrer mais felinos, fui surpreendido por Vasily, que segurava uma caneca entre as patas.</p>
+<p>— Para onde você acha que está indo, Ivan?</p>
+<p>— Estou indo socorrer mais felinos! Não temos tempo para isso!</p>
+<p>Tentei sair daquele vestiário, mas ele colocou a pata em meu peito, impedindo-me de passar.</p>
+<p>— Você está horrível. Tente descansar um pouco.</p>
+<p>— Não tenho tempo para ficar discutindo critérios de beleza contigo! Ainda mais em um momento como esse, Vasily!</p>
+<p>— Temos outras equipes que podem te substituir.</p>
+<p>Conseguimos mobilizar todos os socorristas do nosso país. Você está cansado.</p>
+<p>Ele tinha razão. Eu estava exausto, mas não podia parar por conta disso.</p>
+<p>— Eu não posso parar, Vasily. Ainda há muitos felinos precisando de ajuda. Se Ruslan consegue fazer isso, eu também preciso fazer.</p>
+<p>— Ruslan está sendo substituído agora mesmo. A situação foi controlada. Você precisa se acalmar, Ministro. Tome isso.</p>
+<p>Ele me entregou a caneca que mantinha entre as patas, e eu bebi o líquido que estava dentro sem perguntar o que era. Tinha um gosto doce, parecido com chocolate.</p>
+<p>— O que é isso, Vasily?</p>
+<p>— Isso vai te ajudar a dormir, Ministro. Tente relaxar um pouco.</p>
+<p>Ele havia me drogado? Não tive muito tempo para refletir sobre o que estava acontecendo, pois o cansaço me atingiu como um tsunami, e eu apaguei em poucos segundos.</p>
+<p>Minha visão estava turva. Alguém estava me chamando, mas eu não conseguia distinguir quem era. Seu rosto estava borrado.</p>
+<p>— Senhor? Presidente?</p>
+<p>Era a voz de um felino. Havia muito barulho ao redor. Era como se eu tivesse sido atropelado por um caminhão. Meus sentidos finalmente se ajustaram, e pude ver o rosto de Ruslan, preocupado comigo. Ele ainda usava o seu uniforme vermelho.</p>
+<p>— Que horas são?</p>
+<p>Lentamente, ele levantou a manga do uniforme e verificou o relógio.</p>
+<p>— Agora são quinze para a uma da tarde, senhor.</p>
+<p>Como eu havia conseguido dormir por tanto tempo? Tentei me levantar rapidamente, mas a tontura não permitiu. Eu fechava e abria os olhos lentamente.</p>
+<p>— Vasily te deu um calmante, certo?</p>
+<p>— Ele me drogou?</p>
+<p>— De forma alguma, senhor. Em tragédias como essa, os socorristas têm dificuldade para dormir. Normalmente, têm pesadelos. Então, oferecemos isso como uma cortesia profissional. Como foi a sua primeira vez bebendo isso, deve ser bastante forte, mas fique tranquilo que o efeito desaparece em poucos minutos. Ele tinha razão. A cada segundo que se passava, eu recobrava mais a consciência, até o momento em que consegui ficar de pé.</p>
+<p>— Você agiu muito bem, senhor Ministro. Em toda a minha carreira, nunca achei que trabalharia ao lado de um felino tão importante quanto você.</p>
+<p>Eu gostaria de agradecer, mas a minha mente só conseguia pensar em uma única coisa.</p>
+<p>— Eu trouxe uma filhote nos meus braços... Eu quero vê-la.</p>
+<p>Ele acenou com a cabeça e fez um gesto com a pata direita, indicando que eu deveria segui-lo. Saímos do vestiário e caminhamos em direção ao campo, passando por dezenas de macas. Os felinos não gritavam mais. A maior parte deles encontrava-se em observação. Por um golpe de sorte, encontramos a mesma felina que havia pegado aquela criança dos meus braços. Ela estava indo embora; seu plantão havia acabado.</p>
+<p>— Boa tarde. Eu gostaria de ver aquela felina que entreguei a você ontem.</p>
+<p>Ela demorou alguns segundos para entender do que eu estava falando. Seus olhos estavam fundos, e parte do seu rosto estava machucada devido ao aperto e ao uso prolongado da máscara.</p>
+<p>— Você está falando da Polina?</p>
+<p>Então esse era o nome dela?</p>
+<p>— Sim. A felina que eu te entreguei. Quero vê-la. Onde ela está?</p>
+<p>A médica permaneceu completamente imóvel. Não havia expressão nenhuma em seu rosto; era como se estivesse pensando cuidadosamente no que iria falar. Lentamente, ela colocou a pata no bolso do jaleco e me entregou uma pequena correntinha. O objeto estava sujo de fuligem e amarelado.</p>
+<p>— Ela me pediu para te entregar isso.</p>
+<p>— Onde ela está?</p>
+<p>Ela respirou fundo, mantendo os olhos cravados no chão.</p>
+<p>— Ela infelizmente não resistiu, senhor. Fizemos de tudo, mas ela estava muito contaminada pelo fósforo branco. Voltou a queimar e, infelizmente, não resistiu.</p>
+<p>Naquele momento, o meu mundo congelou.</p>
+<p>— Não... Eu a vi entrar aqui. Você deve estar se confundindo. Tenho certeza de que ela está bem.</p>
+<p>— Ela infelizmente não resistiu, senhor.</p>
+<p>— Impossível. Quero que me mostre onde ela está agora e...</p>
+<p>— Eu sinto muito pela sua perda, senhor. Todos nós perdemos alguém...</p>
+<p>Eu estava tentando controlar a minha irritação, mas não estava conseguindo.</p>
+<p>— Eu tenho certeza de que ela está bem, Ruslan. Eu a vi entrando.</p>
+<p>— Tudo bem. Eu vou mostrar onde ela está.</p>
+<p>A felina de jaleco fez um gesto com a pata, indicando que deveríamos segui-la. Cruzamos todo o campo de futebol até entrarmos em uma sala extremamente silenciosa. Tudo estava escuro e eu não conseguia enxergar um palmo à minha frente. Sem querer, acabei batendo a pata em algo muito rígido. Quando a luz finalmente se acendeu, pude ver que era um salão repleto de caixões. Meu coração falhou uma batida.</p>
+<p>— Venha, ela está aqui.</p>
+<p>Segui aquela felina até o fundo do salão, com o estômago embrulhado. Quando finalmente chegamos, ela usou a pata direita para apontar um caixão pequeno sobre o chão.</p>
+<p>Eu desabei.</p>
+<p>Tentei segurar o choro, mas não foi possível. Eu havia fracassado em minha promessa. Por que não eu? Por que alguém tão jovem?</p>
+<p>— Eu sinto muito, senhor Ministro.</p>
+<p>— Eu quero ficar sozinho. Por favor, me deixem sozinho.</p>
+<p>Ruslan afagou as minhas costas em uma tentativa de me reconfortar e, logo em seguida, saiu da sala junto com a médica. Eu havia fracassado com o povo russo. Eu havia fracassado como cidadão.</p>
+<p>— Me desculpe, Polina.</p>
+<p>Meus olhos estavam fixos no chão quando senti uma pata pesada bater em minhas costas. Aquilo foi um gesto violento. Virei-me rapidamente e me deparei com um dos manifestantes. Ele vestia roupas pretas e me encarava com raiva. Portava uma faca muito afiada na pata.</p>
+<p>— O povo russo deseja justiça contra esses monstros!</p>
+<p>Ninguém confia mais no governo de Boris. Esse verme ditador já permaneceu tempo demais no poder. Queremos que você faça um discurso agora ou o Estado irá cair. O nosso povo já enforcou presidentes e ministros da justiça antes... Não será uma tarefa difícil fazer o mesmo novamente. Você tem cinco minutos. Ele bateu no meu ombro em um gesto de deboche e disse, com um sorriso sádico no rosto:</p>
+<p>— Boa sorte.</p>
+<p>Aquele felino saiu rapidamente da sala. Quase não tive tempo de processar a ameaça quando Ruslan voltou correndo para o salão. Seus olhos estavam esbugalhados. Era como se ele tivesse visto um cachorro.</p>
+<p>— Senhor Ministro...</p>
+<p>— O que foi, Ruslan?</p>
+<p>A boca e as patas dele tremiam enquanto falava.</p>
+<p>— Há uma multidão lá fora querendo que o senhor faça um discurso. Eles estão furiosos, senhor. Eu nunca vi tantos felinos reunidos antes.</p>
+<p>— Não se preocupe, Ruslan. Se a nação russa deseja um discurso... Eles o terão.</p>
+<p>Ele balançou a cabeça, aprovando a minha decisão, mas de forma receosa.</p>
+<p>— O povo gosta de você, senhor Ministro. Que Deus venha a te abençoar em seu discurso.</p>
+<p>Ele saiu rapidamente da sala, deixando-me sozinho com Polina. Coloquei a pata direita sobre o pequeno caixão, tentando me recompor.</p>
+<p>— Eu farei isso por você, Polina.</p>
+<p>Respirei o mais fundo que pude e caminhei para fora. Ao sair da sala, entendi o medo nos olhos de Ruslan. Eram milhares de felinos; todos empunhavam armas brancas e alguns exibiam armas de fogo. Eles estavam espalhados por todo o estádio e, assim que me viram, começaram a gritar:</p>
+<p>— DISCURSO! DISCURSO! DISCURSO!</p>
+<p>Repetiam isso de forma ameaçadora. Alguns me empurraram até o centro do gramado, onde havia um microfone improvisado. Alguém ligou as câmeras, e agora o meu rosto era transmitido nas grandes telas do local. Todos olhavam para mim. O silêncio que se seguiu foi pesado, quebrado apenas pelos gemidos distantes dos feridos.</p>
+<p>— Eu não sou um orador. Sou o Ministro da Justiça. Minha função é calcular o custo e aplicar a lei. E o que vejo aqui, neste campo, é um custo inaceitável.</p>
+<p>Fiz uma pequena pausa, olhando para os rostos dos feridos e para os manifestantes raivosos.</p>
+<p>— Nós vimos o caos. Vimos o fogo que não se apaga. Vimos a prova de que a barbárie ainda existe. Os terroristas que fizeram isso acreditaram que poderiam nos reduzir a cinzas. Eles acreditaram que poderiam nos transformar em vítimas sem vontade. Eles apostaram na nossa fraqueza.</p>
+<p>Peguei a pequena correntinha de Polina que estava no meu bolso e a segurei com força.</p>
+<p>— A Constituição da Mãe Rússia é clara: o livre-arbítrio é o alicerce de nossa sociedade. Os terroristas escolheram o mal. Mas vocês, ao sobreviverem, ao ajudarem, ao não se renderem ao pânico, escolheram a ordem. Vocês escolheram a vida. Eles querem que duvidemos de nós mesmos. Eles querem que duvidemos da nossa capacidade de escolha. Mas eu lhes digo: a dor que vocês sentem agora é a prova da sua liberdade. É a prova de que vocês são agentes morais, e não meros animais. Os terroristas tentaram nos determinar. Mas nós escolhemos resistir. Eu não lhes prometo paz. Eu lhes prometo ordem. Eu lhes prometo que a lei será a ferramenta mais afiada que já existiu. Eu lhes prometo que cada gota de sangue derramada aqui será quantificada e retribuída com uma precisão que eles jamais imaginaram. A escolha é de vocês. Vocês querem uma constituição que permita esse tipo de monstruosidade ou uma que destrua esses terroristas? Se vocês acreditam na Mãe Rússia, se vocês acreditam na sua capacidade de escolha, então escolham a ordem. Escolham a lei. Escolham a força fria que irá garantir que este horror jamais se repita.</p>
+<p>Afastei-me lentamente do microfone. O silêncio era brutal. Eu não sabia o que esperar. De um momento para o outro, a multidão começou a gritar:</p>
+<p>— IVAN! IVAN! IVAN!</p>
+<p>Eles repetiam isso sem parar. Um dos manifestantes me abraçou com lágrimas nos olhos, enquanto dizia:</p>
+<p>— Faça com que esses malditos paguem. A Mãe Rússia não pode descansar até que encontre cada um desses terroristas.</p>
+<p>Aquele felino se afastou de mim lentamente. A multidão não parava de gritar o meu nome. Nunca me senti tão encorajado em toda a minha vida.</p>
+<div class="end">
+<p><strong>Gostou do primeiro capítulo?</strong> O livro continua com a Catábase e a Anábase.</p>
+<a class="btn" data-checkout data-loc="capitulo" href="#oferta">QUERO LER AGORA</a>
+<p class="mu" style="margin:14px 0 0;font-size:.9rem">E-book em PDF. Não é livro impresso.</p>
+</div>
+</div>
+</details>
+</div></div></section>
+
+<!-- =================== DEPOIMENTOS (galeria: 2º e 3º vídeos) =================== -->
+<section class="band"><div class="wrap">
+<h2>Relatos reais de leitores</h2>
+<p class="mu">Três leitores falam sobre o livro. Toque para assistir.</p>
+<div class="vids">
+<figure><video controls preload="none" playsinline poster="assets/poster-2.webp" data-i="1" aria-label="Depoimento em vídeo de leitor, 1 minuto e 13 segundos"><source src="assets/depoimento-2.mp4" type="video/mp4">Seu navegador não reproduz este vídeo.</video><figcaption>Depoimento de leitor, 1 min 13 s</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="assets/poster-3.webp" data-i="2" aria-label="Depoimento em vídeo de leitor, 1 minuto e 59 segundos"><source src="assets/depoimento-3.mp4" type="video/mp4">Seu navegador não reproduz este vídeo.</video><figcaption>Depoimento de leitor, 1 min 59 s</figcaption></figure>
+</div>
+</div></section>
+
+<!-- =================== PARA QUEM É ESTE LIVRO =================== -->
+<section class="fit" id="para-quem"><div class="wrap">
+<h2>Para quem é este livro</h2>
+<div class="cols">
+<div><h3>É para você se</h3><ul>
+<li>Gosta de filosofia contada como história, com poder, liberdade e moralidade em jogo.</li>
+<li>Prefere ser desafiado a ser consolado.</li>
+<li>Quer pensar sobre determinismo e livre-arbítrio sem abrir um tratado.</li>
+</ul></div>
+<div class="no"><h3>Não é para você se</h3><ul>
+<li>Procura uma leitura leve para relaxar.</li>
+<li>Quer respostas prontas. Este livro termina com perguntas melhores.</li>
+</ul></div>
+</div>
+<!-- Temas centrais e referências: listas vêm de config.js (temas / referencias) -->
+<div class="chips" id="temas" hidden><h3>Temas centrais</h3><ul id="temasList"></ul></div>
+<div class="chips" id="refs" hidden><h3>Se você gosta de…</h3><ul id="refsList"></ul></div>
+</div></section>
+
+<!-- =================== AUTOR =================== -->
+<section class="author"><div class="wrap">
+<figure class="portrait"><img src="assets/autor-renan-web.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Renan Ruan Vilas Boas, autor de Sociedade Felina"></figure>
+<div>
+<h2>Renan Ruan Vilas Boas</h2>
+<p>Escrevo para questionar certezas, não para agradar. Sociedade Felina é a minha resposta a um mundo anestesiado e dócil: uma história que expõe como o poder funciona e convida você a examinar o seu próprio cativeiro.</p>
+<p>A história nasceu de um sonho: um deserto, um felino de olhos gelados e uma frase que não me largou ao acordar. Passei dias tentando esquecê-la e não consegui. Foi essa inquietação que me fez tirar a ideia da cabeça e levá-la ao papel, até virar Sociedade Felina.</p>
+<p class="mu" style="margin-top:1em">Não é uma leitura confortável. É uma leitura que pede coragem de quem a faz.</p>
+</div>
+</div></section>
+
+<!-- =================== FAQ (antes da oferta final) =================== -->
+<section id="faqSection" style="padding-top:0"><div class="wrap">
+<h2 style="text-align:center">Perguntas frequentes</h2>
+<!-- Perguntas e respostas vêm de config.js > faq (o app.js monta a sanfona) -->
+<div class="faq" id="faq"></div>
+</div></section>
+
+<!-- =================== OFERTA FINAL =================== -->
+<section class="offer" id="oferta"><div class="wrap"><div class="box">
+<img src="assets/capa-livro.webp" width="1213" height="1296" loading="lazy" decoding="async" alt="Capa do e-book Sociedade Felina">
+<h2 style="font-size:2.2rem">Sociedade Felina</h2>
+<ul>
+<li>Acesso imediato ao e-book completo em PDF</li>
+<li>Leitura compatível com celular, tablet, Kindle/e-readers e computador</li>
+<li>Garantia incondicional de 7 dias pela Hotmart</li>
+</ul>
+<p class="price"><strong>R$&nbsp;47,00</strong></p>
+<p class="fmt">E-book em PDF. Não é livro impresso.</p>
+<p class="mu parc" hidden style="font-size:.95rem">Ou 6x de R$&nbsp;<b data-parc></b> no cartão</p>
+<a class="btn" data-checkout data-loc="oferta" href="#oferta">QUERO LER AGORA</a>
+<div class="seal"><b>7</b><span><strong style="color:var(--tx)">Garantia incondicional de 7 dias.</strong> Se a leitura não for para você, peça o reembolso pela Hotmart, sem burocracia.</span></div>
+</div></div></section>
+
+</main>
+
+<!-- =================== RODAPÉ LEGAL E SUPORTE ===================
+     Campos vêm de config.js > suporte e legal. Canal desativado ou vazio = oculto. -->
+<footer id="rodape"><div class="wrap">
+<div class="fgrid">
+  <div>
+    <h4>Suporte</h4>
+    <ul>
+      <li data-f="email"></li>
+      <li data-f="whatsapp"></li>
+      <li data-f="instagram"></li>
+      <li data-f="horario"></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Informações legais</h4>
+    <ul>
+      <li><a data-f-link="privacidade" href="privacidade.html">Política de Privacidade</a></li>
+      <li><a data-f-link="termos" href="termos.html">Termos de Uso</a></li>
+      <li><button type="button" data-cookie-prefs>Preferências de cookies</button></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Vendedor</h4>
+    <ul>
+      <li data-f="razao"></li>
+      <li data-f="cnpj"></li>
+      <li data-f="endereco"></li>
+    </ul>
+  </div>
+</div>
+<div class="fine">
+  <p>© <span id="ano">2026</span> Renan Ruan Vilas Boas. Todos os direitos reservados.</p>
+  <p>Pagamento processado com segurança pela Hotmart. Garantia incondicional de 7 dias conforme as regras da plataforma.</p>
+  <p id="avisoMeta" hidden>Este site não é afiliado ao Facebook, Instagram, Google ou a qualquer entidade dessas empresas. Depois que você sai dessas plataformas, a responsabilidade pelo conteúdo é exclusivamente deste site.</p>
+</div>
+</div></footer>
+
+<!-- Botão fixo (mobile): aparece depois do botão do Hero sair da tela e some na oferta final -->
+<div class="sticky" id="sticky"><span class="mu">Sociedade Felina<b>R$&nbsp;47,00</b></span><a class="btn sm" data-checkout data-loc="sticky" href="#oferta">COMPRAR</a></div>
+
+<!-- Scripts: defer = não bloqueiam a renderização. Ordem importa. -->
+<script src="config.js" defer></script>
+<script src="tracking.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
